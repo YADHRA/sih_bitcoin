@@ -1,0 +1,312 @@
+wallet_id,label,pattern_type,cluster_id,reason,confidence
+bc1qcabc2c416c148c8982def896ee6df4be56a19f,normal,none,,No suspicious structural or timing pattern observed.,0.938
+bc1q5bddbbe5d9ed6edfe98d7eff4e3eead5c782b0,normal,none,,No suspicious structural or timing pattern observed.,0.974
+bc1q6ea3b94aaabddaa4026cf98cec6afb83a229cf,normal,none,,No suspicious structural or timing pattern observed.,0.956
+bc1q9e356cd8ceadda315a07a7acbdc93c1075a39f,normal,none,,No suspicious structural or timing pattern observed.,0.907
+bc1q9b2368c4cfeb1efc31ae3dfdad717d432afa08,normal,none,,No suspicious structural or timing pattern observed.,0.958
+bc1qf2b59bd1bdcb861863edb62917d677c0bdcf0c,normal,none,,No suspicious structural or timing pattern observed.,0.96
+bc1q68bd5bf4e3c9c04d36f5c90ebef1c72e2b5c4c,normal,none,,No suspicious structural or timing pattern observed.,0.988
+bc1q94b2a5c5eebdb5bf9b15a74b0014165e5c6f27,normal,none,,No suspicious structural or timing pattern observed.,0.942
+bc1q3659e05dc8768bb034da1029ff89dad5fb65e4,normal,none,,No suspicious structural or timing pattern observed.,0.953
+bc1q72dd5990a18a6adf9e7fdbd26b1e9af10cdc4d,normal,none,,No suspicious structural or timing pattern observed.,0.965
+bc1qec0b4ef09e6ccfff2ca825b5f362ac58dd4fa6,normal,none,,No suspicious structural or timing pattern observed.,0.945
+bc1q9bda372bdd1cbc7b8b01a14eb62af3ce120c67,normal,none,,No suspicious structural or timing pattern observed.,0.978
+bc1q0e5b7707eeecbddffdcacb0d721bfcc37fff6e,normal,none,,No suspicious structural or timing pattern observed.,0.983
+bc1q743328db8ee5ef71ee8652e6e82ef2feaecb39,normal,none,,No suspicious structural or timing pattern observed.,0.976
+bc1qc598c7d5ea6bf2b17ffe7af1cfe9eaaf404f9d,normal,none,,No suspicious structural or timing pattern observed.,0.985
+bc1qfec6daf010588aa67df07cb49e35c89ff603ff,normal,none,,No suspicious structural or timing pattern observed.,0.986
+bc1q5ddf0b4588d833a6cda3cf18e3f42ffbb7414d,normal,none,,No suspicious structural or timing pattern observed.,0.972
+bc1q5f358e74f1a4f9bfef9d96fd3cf2a94fadbdba,normal,none,,No suspicious structural or timing pattern observed.,0.983
+bc1qfd92a8d614d2e9bad2c4fa57ffa04d4b0aac7d,normal,none,,No suspicious structural or timing pattern observed.,0.961
+bc1q5093fce4de6b84e76ee00b12eefefe088757ae,normal,none,,No suspicious structural or timing pattern observed.,0.943
+bc1qe8d56eb1abe28745ccb8c0745a3dcd010fa167,normal,none,,No suspicious structural or timing pattern observed.,0.915
+bc1q565592db3ef683dfb49b6fd94abfdfb4cf3f5c,normal,none,,No suspicious structural or timing pattern observed.,0.975
+bc1q010111febcb38134ae7fe6044b6ed2c940a2a4,normal,none,,No suspicious structural or timing pattern observed.,0.91
+bc1q391ec15cabe9ddafb2afbeaabd22de35d2ca60,normal,none,,No suspicious structural or timing pattern observed.,0.937
+bc1q8edd14b523b7cf7e464b2bf265ed4dab6c0ead,normal,none,,No suspicious structural or timing pattern observed.,0.965
+bc1q518bc3830bad9ee8cba01cc872ee2356cbcb68,normal,none,,No suspicious structural or timing pattern observed.,0.981
+bc1qecef3c149d4962dcb3ce1564cacdda9a3a5881,normal,none,,No suspicious structural or timing pattern observed.,0.963
+bc1qb4bb9dbee9c9045e3e6edefccaa98ba06752aa,normal,none,,No suspicious structural or timing pattern observed.,0.96
+bc1qd8bae0cfbbd6cacaa36d745aca0d1b4fa2b9fd,normal,none,,No suspicious structural or timing pattern observed.,0.949
+bc1qff1b8b5e3357b8cc2aef18e20b2b79cbfcda1c,normal,none,,No suspicious structural or timing pattern observed.,0.971
+bc1q3dabc87ed31e6bd92bda32ff7bd94cca4eb5fa,normal,none,,No suspicious structural or timing pattern observed.,0.987
+bc1qdd30d794ca894d6bd0c75561217e7c3fe4cf00,normal,none,,No suspicious structural or timing pattern observed.,0.987
+bc1q958bb5c6ed2e01ddee4bfcf59c2898b5aedbaf,normal,none,,No suspicious structural or timing pattern observed.,0.956
+bc1qc8ce9e5b664321fe49c232aa1ccfd01a56ff7c,normal,none,,No suspicious structural or timing pattern observed.,0.988
+bc1q223dce0ccbf76ca072486edd78d182dac274ea,normal,none,,No suspicious structural or timing pattern observed.,0.94
+bc1q14a7de9c5ccfae3db2d60109cde2d929ceb05f,normal,none,,No suspicious structural or timing pattern observed.,0.936
+bc1q13814deead2507e7df9cca28baddc8f7735fb1,normal,none,,No suspicious structural or timing pattern observed.,0.902
+bc1qbec2b6d0086a12efef46ab0c9f0ceb84299c27,normal,none,,No suspicious structural or timing pattern observed.,0.972
+bc1qc25c58ded9bb6f0e066a48a1e42fea59bb53dd,normal,none,,No suspicious structural or timing pattern observed.,0.956
+bc1qbfabdd255e0cd55ba4a2fb9ec48a137a95fc98,normal,none,,No suspicious structural or timing pattern observed.,0.977
+bc1q6b21e3fda7e11b50ad99bd4fe61b499acafe0f,normal,none,,No suspicious structural or timing pattern observed.,0.953
+bc1q886c809490bdd824d19dfcb7af3ea7c52671cd,normal,none,,No suspicious structural or timing pattern observed.,0.963
+bc1qf5da9da4bdfe1735abcfec1d6c3f4fbd5ce0bb,normal,none,,No suspicious structural or timing pattern observed.,0.921
+bc1qbb37fe202b01212bfb473d643fdfcae0b2ccda,normal,none,,No suspicious structural or timing pattern observed.,0.921
+bc1q79f40f1c3be86ce04ede5ed24cab7a5fce54d5,normal,none,,No suspicious structural or timing pattern observed.,0.945
+bc1qd9a8f025cfb5ddfedfe43cebcdf923921de8bc,normal,none,,No suspicious structural or timing pattern observed.,0.95
+bc1q9cf2c5da7570e435cdd77fd429b86071603a8d,normal,none,,No suspicious structural or timing pattern observed.,0.972
+bc1qa448b4ea3b5f6dbcf9e43ac2b56eff35aba7e5,normal,none,,No suspicious structural or timing pattern observed.,0.958
+bc1q82ee3beafcbe04232d2e6d1c7fee33bca1edbe,normal,none,,No suspicious structural or timing pattern observed.,0.965
+bc1q56bec5e1fa05ccc94d9f129cb6a6e85d9c1d68,normal,none,,No suspicious structural or timing pattern observed.,0.909
+bc1qc1acb2fbf1ffbc77aa20cc1d88fb6fe4e0841d,normal,none,,No suspicious structural or timing pattern observed.,0.919
+bc1qc3a9d18f25fbff8c774b77fd63f3d39feaffed,normal,none,,No suspicious structural or timing pattern observed.,0.916
+bc1qb074512af90ccc9018e080f35208e2fdd96e4b,normal,none,,No suspicious structural or timing pattern observed.,0.988
+bc1qd3afe1063fcf58cdc42f5fe9ed1ad69afe660d,normal,none,,No suspicious structural or timing pattern observed.,0.902
+bc1qbaa3996c4a1fefa9bfdd9a4a984ea258df9b01,normal,none,,No suspicious structural or timing pattern observed.,0.947
+bc1qf5cfd3ebdebcf216c2d6ef7bb9cfc618fb2dbe,normal,none,,No suspicious structural or timing pattern observed.,0.965
+bc1qc10b8d1d9ee6feefd08f51df30cbbcd5ebc3cb,normal,none,,No suspicious structural or timing pattern observed.,0.956
+bc1qefb7c9d7baea2fb0aff80c25dcd7c8bd65bb66,normal,none,,No suspicious structural or timing pattern observed.,0.916
+bc1qf9c873ea8c0897dac6e225bc8a9a8ba5fe0fcf,normal,none,,No suspicious structural or timing pattern observed.,0.967
+bc1q83be4cacefcddece4f9b4592f1fd9fed855bcf,normal,none,,No suspicious structural or timing pattern observed.,0.955
+bc1q7fc46b8adeccda4edb56e0a9f8f83c57efd633,normal,none,,No suspicious structural or timing pattern observed.,0.99
+bc1q2f783c2d2afd26e52e5eee9f66bed6e37b0caa,normal,none,,No suspicious structural or timing pattern observed.,0.96
+bc1qbbcfc671c22deb733dc92bdcdc8cf8cfb1e8c0,normal,none,,No suspicious structural or timing pattern observed.,0.989
+bc1q9bc600acb97c9edddcb893c2d0e96f81550fbd,normal,none,,No suspicious structural or timing pattern observed.,0.955
+bc1qd994c95ab4f8bb2e9754ef5f9090448a9bddba,normal,none,,No suspicious structural or timing pattern observed.,0.969
+bc1q8b1ad02fcb7d184ecc1652385b51ebf2a0f842,normal,none,,No suspicious structural or timing pattern observed.,0.952
+bc1q1be1c6c5cbccc0710ae7bb2dcb6a19d43efb7c,normal,none,,No suspicious structural or timing pattern observed.,0.95
+bc1q35299ce81ffff9ae43ad545dc18dfc2c58ff31,normal,none,,No suspicious structural or timing pattern observed.,0.907
+bc1q76a5cdf687d8f2f4a1cbad5e74b5d8c556cd7e,normal,none,,No suspicious structural or timing pattern observed.,0.943
+bc1qa469e61a9a7996ac4acb718d8fd3e30eaf2b9e,normal,none,,No suspicious structural or timing pattern observed.,0.931
+bc1qb96dfded2ff85b98ad80083bd9dceacd2b4be6,normal,none,,No suspicious structural or timing pattern observed.,0.913
+bc1qef5eb3c3e0db7ba65b138ff0aedffbec3ad077,normal,none,,No suspicious structural or timing pattern observed.,0.952
+bc1q3985ed4ea7b7bfdaa66d8dcecaf9af39af3791,normal,none,,No suspicious structural or timing pattern observed.,0.961
+bc1q04d86daabeff0b8f3fc7dedd3b5bb6e2cfd0ed,normal,none,,No suspicious structural or timing pattern observed.,0.913
+bc1q9f07fe64dfaa6d7a1190dbe854faa1b19fefd7,normal,none,,No suspicious structural or timing pattern observed.,0.933
+bc1q6cc78a0dfd288bbda4feee305fe1968acabcfc,normal,none,,No suspicious structural or timing pattern observed.,0.918
+bc1q801fbaaa4fce3fed62dacfd8ba505ca538ce8b,normal,none,,No suspicious structural or timing pattern observed.,0.93
+bc1qab253090ec8549413edd14f3374ba7b5fddb6d,normal,none,,No suspicious structural or timing pattern observed.,0.908
+bc1qdb457eec6e6a8f8bafdaef9363aee66addaaff,normal,none,,No suspicious structural or timing pattern observed.,0.923
+bc1q2b44b4aeeaeed75d5d9f6de1fae90f4add794f,normal,none,,No suspicious structural or timing pattern observed.,0.987
+bc1qee0aaa1d3679c6d2badef79919a5d9aafeeac5,normal,none,,No suspicious structural or timing pattern observed.,0.938
+bc1qfa65ec6608264c9fb5ae518a7dbae4883659fc,normal,none,,No suspicious structural or timing pattern observed.,0.964
+bc1qa93efe9c476d55cbb83fc0575aef462aa97b40,normal,none,,No suspicious structural or timing pattern observed.,0.916
+bc1q493ed466cc8eef4799a18dedbfe3cce71854f8,normal,none,,No suspicious structural or timing pattern observed.,0.914
+bc1qdc3e3f4eb6d4d435bec6ff99dfffd2f22ca83b,normal,none,,No suspicious structural or timing pattern observed.,0.987
+bc1qb3314b2547526f02d95871613e8142a5e75ccb,normal,none,,No suspicious structural or timing pattern observed.,0.919
+bc1q6efcbdc6c98bf8b0dc8ace103af22089abbb56,normal,none,,No suspicious structural or timing pattern observed.,0.907
+bc1qc3dca9eef3fc26b415c9c6abe2ff1cf7cf50a9,normal,none,,No suspicious structural or timing pattern observed.,0.915
+bc1qc4b18ebefe1b62df1893eaefa3e8dcfcfc8cbf,normal,none,,No suspicious structural or timing pattern observed.,0.927
+bc1q516dc754b4dcb9e0b882ea0e6fe406abc9b6ba,normal,none,,No suspicious structural or timing pattern observed.,0.955
+bc1q068c3468ff499ba166bdcdec80ce7312bebebf,normal,none,,No suspicious structural or timing pattern observed.,0.981
+bc1q4cffaad1bf158ff413696739edc4f9aeabe6cb,normal,none,,No suspicious structural or timing pattern observed.,0.912
+bc1q4e9085dacd64e3960aff4eefb2b7ea29805f07,normal,none,,No suspicious structural or timing pattern observed.,0.936
+bc1q3d6d7a2018771a4adfd9abb4648404b05cfe6b,normal,none,,No suspicious structural or timing pattern observed.,0.959
+bc1qc6bb2dac758dcdbbfd8ab9bda8a1f54e4ceb4e,normal,none,,No suspicious structural or timing pattern observed.,0.954
+bc1q0c675ac2bc7ddc59cb673fa6d3ca345eeb9922,normal,none,,No suspicious structural or timing pattern observed.,0.906
+bc1q1596668e4271e217b3d2de2ff4fa8acfd8d4e2,normal,none,,No suspicious structural or timing pattern observed.,0.99
+bc1q674a591cede6c9d673a5ef3aefdae02ea5ed6c,normal,none,,No suspicious structural or timing pattern observed.,0.918
+bc1qcc49ede6dea2e17b9f2676b51ce6bb4fdfea3d,normal,none,,No suspicious structural or timing pattern observed.,0.9
+bc1qce6bbb170f7c7cee6231e7ed06e6cefaa74e5f,normal,none,,No suspicious structural or timing pattern observed.,0.902
+bc1qdf9f8c60c29a166f1a4978f6e8f19e8b1dcec5,normal,none,,No suspicious structural or timing pattern observed.,0.942
+bc1q521ff03bae5d57fb0d299546b6c2b43cbe60b5,normal,none,,No suspicious structural or timing pattern observed.,0.911
+bc1q6937da0deadde31bbd0d9cd844d34b9fdae8f2,normal,none,,No suspicious structural or timing pattern observed.,0.917
+bc1q3e345d4ba8ba0d3fbd734a51ebd4152f1d6af9,normal,none,,No suspicious structural or timing pattern observed.,0.97
+bc1q6baa69e6f52b7ec7042625adf3c80ff8d16fd9,normal,none,,No suspicious structural or timing pattern observed.,0.969
+bc1qcd1ef08699afdbbe0a0b85dffaaebdba118c3f,normal,none,,No suspicious structural or timing pattern observed.,0.956
+bc1q5e187d1e479c4b83e9bebb4ad99bd0de82dfcd,normal,none,,No suspicious structural or timing pattern observed.,0.947
+bc1qd4ef2cfbc845f060fea6920bc2eeecb4cf8a8c,normal,none,,No suspicious structural or timing pattern observed.,0.961
+bc1qc8622a06be8aeddaabbdd7dcdae4fad01c6b6d,normal,none,,No suspicious structural or timing pattern observed.,0.955
+bc1qe772adedac5c5bdeeeed3c023bd0dc3c9b86b8,normal,none,,No suspicious structural or timing pattern observed.,0.984
+bc1q4947efa18e288bee932aaf6e06ec632e29b58d,normal,none,,No suspicious structural or timing pattern observed.,0.922
+bc1q656875d135c7d3b8d7daf7ce9787dfddb8afc5,normal,none,,No suspicious structural or timing pattern observed.,0.924
+bc1qa06bcecf6657293cdf5c9b0f528c20dcde83a7,normal,none,,No suspicious structural or timing pattern observed.,0.93
+bc1q102ca9a47dbe7af34e0ff6c70c7303c4986ada,normal,none,,No suspicious structural or timing pattern observed.,0.942
+bc1q9a5ce8ed64e472d2216ebd52eaa6dcf7aeb6ba,normal,none,,No suspicious structural or timing pattern observed.,0.967
+bc1qf05157acf4eaab15ba4d1feffaad9ccafe5e5e,normal,none,,No suspicious structural or timing pattern observed.,0.938
+bc1qf615e9fe82cef3a19dffe1316ce1c4a5abac8e,normal,none,,No suspicious structural or timing pattern observed.,0.926
+bc1q0a99bad24e4ee43fc5bcada2dad1cbef264e04,normal,none,,No suspicious structural or timing pattern observed.,0.945
+bc1qebbad3dfbbb7db4ad7c2eec153c0b7afdec4ff,normal,none,,No suspicious structural or timing pattern observed.,0.92
+bc1q5eede5413ca57b4efde9bdff799d8cdcc9c5b8,normal,none,,No suspicious structural or timing pattern observed.,0.955
+bc1qe4c109ec0312aaebd769fe7413174fadf1da88,normal,none,,No suspicious structural or timing pattern observed.,0.917
+bc1q4ff0fcb1cbeb1390825ad61eece68bfbccd91a,normal,none,,No suspicious structural or timing pattern observed.,0.91
+bc1q932dddcc996a62a8f3efc8776166e97f5f82a7,normal,none,,No suspicious structural or timing pattern observed.,0.975
+bc1q1e0350fc957d593abb933ea8cc5cbcd2b82ac9,normal,none,,No suspicious structural or timing pattern observed.,0.951
+bc1q3fedbca5f2dadefbd7b650426fbbce18ba74ac,normal,none,,No suspicious structural or timing pattern observed.,0.932
+bc1q90b1d1636baa4cae067dc19e8774af8cfdccdf,normal,none,,No suspicious structural or timing pattern observed.,0.955
+bc1qf6fa9c2efef1e0d1df5fdc2af4539c4acfaddb,normal,none,,No suspicious structural or timing pattern observed.,0.921
+bc1q81ffa2667ffed41defff0dc6af5f8ba9711bc9,normal,none,,No suspicious structural or timing pattern observed.,0.958
+bc1qda4aefe1e8e89d71afe1ee1c2ab68ced73bb8a,normal,none,,No suspicious structural or timing pattern observed.,0.908
+bc1qcb975bcd682bb5bc1ef4604acea1d81ac2bac3,normal,none,,No suspicious structural or timing pattern observed.,0.947
+bc1q40bd0363dceefc8a48a8bf7a389829f7c09cbc,normal,none,,No suspicious structural or timing pattern observed.,0.937
+bc1qdc9e8a7c2acb6d961a5df3aee1a5e0f5db6b8b,normal,none,,No suspicious structural or timing pattern observed.,0.936
+bc1qa79ac024f2a7b51b9e8cfb22c022726f5ca35c,normal,none,,No suspicious structural or timing pattern observed.,0.959
+bc1qfa5adcb46fdf417dfe5a76a0d10a714cb4cfed,normal,none,,No suspicious structural or timing pattern observed.,0.941
+bc1qae1217b6f17d1c40c31a7ec5d4f6b46ddc20cc,normal,none,,No suspicious structural or timing pattern observed.,0.989
+bc1q7a1f57ebe73338df303b5bdfc0e6f70caa5f6d,normal,none,,No suspicious structural or timing pattern observed.,0.96
+bc1qd2cbcbec2c2d9edfb1046ae652500cb6e1e8f5,normal,none,,No suspicious structural or timing pattern observed.,0.921
+bc1q7b0bceee1b3ace650ea25eec9492af5bd94a66,normal,none,,No suspicious structural or timing pattern observed.,0.907
+bc1qda2ce74cb2bdf16b4573a1876be83bf1a5bd92,normal,none,,No suspicious structural or timing pattern observed.,0.929
+bc1qaa44ba0ed2b23853a6ca0d21122973272ee733,normal,none,,No suspicious structural or timing pattern observed.,0.936
+bc1qe8a3c54bb8ab82e260ccbb4fde6c25ea0453b2,normal,none,,No suspicious structural or timing pattern observed.,0.935
+bc1qadcea12fdfd1c57b2ee19d26be6901ebe9dec5,normal,none,,No suspicious structural or timing pattern observed.,0.959
+bc1qef9b861b9c77ee26a7a2b3a2f11e6e8ec3eff0,normal,none,,No suspicious structural or timing pattern observed.,0.985
+bc1qc5ffbc4d57ecaa23fb52cccdab55d65eb2127f,normal,none,,No suspicious structural or timing pattern observed.,0.939
+bc1qf7514edff0bfabf089883ecac8c6bc7fcb9fe0,normal,none,,No suspicious structural or timing pattern observed.,0.927
+bc1qe22d6d5adb3be63e89b1fc5f0bdd51eb0f77bf,normal,none,,No suspicious structural or timing pattern observed.,0.985
+bc1q1eaccb5438cfb7dca7e33bb88d5dab33f5b6f4,normal,none,,No suspicious structural or timing pattern observed.,0.953
+bc1qd9aedecead96538bcb7a9aa5dff3a9add8a0bf,normal,none,,No suspicious structural or timing pattern observed.,0.933
+bc1q276f372e1d93acfe9d9c501fdde2dc8bfd1e0d,normal,none,,No suspicious structural or timing pattern observed.,0.977
+bc1qecffdc6186baf7dcd6baa63eb3287e40abecb5,normal,none,,No suspicious structural or timing pattern observed.,0.912
+bc1q5b5bb21e3bcad7ebea17f585eb2ab6cbaeebcb,criminal,fan_in,cluster_fanin_1,Collector wallet received funds from 4 distinct wallets within a 239-minute window.,0.734
+bc1q48bb8d177f8b99309242dccbc9585e6ed728e0,criminal,fan_in,cluster_fanin_1,Sender wallet in a fan-in collection cluster.,0.771
+bc1q5cab6cf5f6ddda8fc4c89bc4ce5cdbbae65dad,criminal,fan_in,cluster_fanin_1,Sender wallet in a fan-in collection cluster.,0.761
+bc1q7a699be6b9acdec49cf5f07cb92d5a93cab00f,criminal,fan_in,cluster_fanin_1,Sender wallet in a fan-in collection cluster.,0.733
+bc1q0787fa209ef96a7acbaf8e4e0ccf8f2a140e0f,criminal,fan_in,cluster_fanin_1,Sender wallet in a fan-in collection cluster.,0.697
+bc1qc7390fe21fdf6985ebd5a13d8cd6b957ebde5a,criminal,fan_in,cluster_fanin_2,Collector wallet received funds from 4 distinct wallets within a 559-minute window.,0.684
+bc1qc14bb0f7055ad9c41814abff6d0dfa0a5648dd,criminal,fan_in,cluster_fanin_2,Sender wallet in a fan-in collection cluster.,0.747
+bc1q7174c35e8ab4ad1bfa722c839ea6afe5f40072,criminal,fan_in,cluster_fanin_2,Sender wallet in a fan-in collection cluster.,0.708
+bc1q946667f5c8da0fe9dda86ef58902e6beeaffb8,criminal,fan_in,cluster_fanin_2,Sender wallet in a fan-in collection cluster.,0.751
+bc1qe4bad0b2adda5fffd9a6cb8a7dcbb1cd7cccef,criminal,fan_in,cluster_fanin_2,Sender wallet in a fan-in collection cluster.,0.719
+bc1qc11c63fd9cdc422cd3dfba2bc1ff4bdb63dbbe,criminal,fan_in,cluster_fanin_3,Collector wallet received funds from 3 distinct wallets within a 406-minute window.,0.756
+bc1q60a3f72cc7c94dad2a15d4f3aeef7e0227cc02,criminal,fan_in,cluster_fanin_3,Sender wallet in a fan-in collection cluster.,0.737
+bc1qdfc142ce81eff7bdba8f2f9fcfabe3ef4d3773,criminal,fan_in,cluster_fanin_3,Sender wallet in a fan-in collection cluster.,0.697
+bc1q3da5e6afe8e260bfd6ee5a1a6b3a6669bba0ee,criminal,fan_in,cluster_fanin_3,Sender wallet in a fan-in collection cluster.,0.774
+bc1qa0dfb3a572f9a9f7f0e0ed6ef3aa616b8a8280,criminal,fan_in,cluster_fanin_4,Collector wallet received funds from 3 distinct wallets within a 674-minute window.,0.752
+bc1q3b15ba67da9357bd69bee4991d29cf10cf8a1b,criminal,fan_in,cluster_fanin_4,Sender wallet in a fan-in collection cluster.,0.701
+bc1q63dba3a56bfcb0c4f9dc32fc0fcdef1cf9e472,criminal,fan_in,cluster_fanin_4,Sender wallet in a fan-in collection cluster.,0.743
+bc1qfde6be82b2bdeb862a4cff2f02feadb4af64ef,criminal,fan_in,cluster_fanin_4,Sender wallet in a fan-in collection cluster.,0.698
+bc1qa12280e2b8b7f3573c7ea7e938a3e14e11decf,criminal,fan_out,cluster_fanout_5,Source wallet distributed funds to 4 distinct wallets within a 697-minute window.,0.734
+bc1q82aa4f05ccdbeb4b36e7b0acc056d51af49ee1,criminal,fan_out,cluster_fanout_5,Receiver wallet in a fan-out distribution cluster.,0.762
+bc1q77f6c67dfa39b3ededd5b4ffebc8988a0ecfc4,criminal,fan_out,cluster_fanout_5,Receiver wallet in a fan-out distribution cluster.,0.737
+bc1q40d4bfefcebd03ab49b9b3cefcbdfec59ffc98,criminal,fan_out,cluster_fanout_5,Receiver wallet in a fan-out distribution cluster.,0.75
+bc1qc132afd4dc0fee2e6ddccb1ec0074a09f050f9,criminal,fan_out,cluster_fanout_5,Receiver wallet in a fan-out distribution cluster.,0.755
+bc1q33e7b73bfbbf9d3d30d5bcf9b75aaae77070c5,criminal,fan_out,cluster_fanout_6,Source wallet distributed funds to 4 distinct wallets within a 475-minute window.,0.751
+bc1qdb977253abf21ec7170d5edd3b8aca0b6cffa1,criminal,fan_out,cluster_fanout_6,Receiver wallet in a fan-out distribution cluster.,0.749
+bc1qed9db6f9f10bbdade853bff9dae35bffeac16f,criminal,fan_out,cluster_fanout_6,Receiver wallet in a fan-out distribution cluster.,0.699
+bc1q1fae412dcd64f3002badc8680bcb7ebfb3acb3,criminal,fan_out,cluster_fanout_6,Receiver wallet in a fan-out distribution cluster.,0.694
+bc1q177fa02b9ae19eaaf4974eb41b3cc527355cdb,criminal,fan_out,cluster_fanout_6,Receiver wallet in a fan-out distribution cluster.,0.721
+bc1qc0e2dbbe5043fc56f0dede4a1d00efce8aed07,criminal,fan_out,cluster_fanout_7,Source wallet distributed funds to 4 distinct wallets within a 406-minute window.,0.709
+bc1q183caf83a67dc3f9973bc27a8e159c7eaff555,criminal,fan_out,cluster_fanout_7,Receiver wallet in a fan-out distribution cluster.,0.766
+bc1q996cd21bffaba4aade316a9f059864cfd36a4b,criminal,fan_out,cluster_fanout_7,Receiver wallet in a fan-out distribution cluster.,0.682
+bc1q1b6a014b9cfabebdb320cd5ad6ae797b3b895f,criminal,fan_out,cluster_fanout_7,Receiver wallet in a fan-out distribution cluster.,0.719
+bc1qb821d63e73cace0fca2bcf1cbdf8fddbb217cf,criminal,fan_out,cluster_fanout_7,Receiver wallet in a fan-out distribution cluster.,0.763
+bc1qd47be371333ed0b6cba39ab032f3a0ffdfd5dd,criminal,fan_out,cluster_fanout_8,Source wallet distributed funds to 2 distinct wallets within a 229-minute window.,0.753
+bc1q1ab85fbdacdb7fbaeedd693efa87975e6ae184,criminal,fan_out,cluster_fanout_8,Receiver wallet in a fan-out distribution cluster.,0.7
+bc1q0fc4e7f1fa6e6fbabbbd57b0ad084d1ad6e85a,criminal,fan_out,cluster_fanout_8,Receiver wallet in a fan-out distribution cluster.,0.738
+bc1q91ab686c657c0e3fde9afcc4d34c56f7a2bbca,criminal,peeling_chain,cluster_peel_9,Wallet in a 3-hop peeling chain retaining ~41% at each hop.,0.778
+bc1qcbceaf364e91aad3e0e3d27d31e7becb54bc8b,criminal,peeling_chain,cluster_peel_9,Wallet in a 3-hop peeling chain retaining ~41% at each hop.,0.741
+bc1q8dfb94d5de4f9ee6dcba99abbec5dac3a29eaf,criminal,peeling_chain,cluster_peel_9,Wallet in a 3-hop peeling chain retaining ~41% at each hop.,0.801
+bc1q27a0dcbb864f0e6f6577b3db4dfba5cd268f14,criminal,peeling_chain,cluster_peel_9,Wallet in a 3-hop peeling chain retaining ~41% at each hop.,0.74
+bc1q546bbcafbbd7ef8af4cdaa0dc57ff2aabea57b,criminal,peeling_chain,cluster_peel_9,Wallet in a 3-hop peeling chain retaining ~41% at each hop.,0.794
+bc1qadd13e56e1ad6b82dba5ce470bb0bfdfed0f97,criminal,peeling_chain,cluster_peel_10,Wallet in a 4-hop peeling chain retaining ~39% at each hop.,0.779
+bc1qfdaeec7440d3decfc78dc46ee5cc8a8ed6caea,criminal,peeling_chain,cluster_peel_10,Wallet in a 4-hop peeling chain retaining ~39% at each hop.,0.79
+bc1qd9d17c75dc62077beeba097588fbcea7e492af,criminal,peeling_chain,cluster_peel_10,Wallet in a 4-hop peeling chain retaining ~39% at each hop.,0.764
+bc1q88ef59c30a1ce65b1d7cdd28b607f5c30ae11a,criminal,peeling_chain,cluster_peel_10,Wallet in a 4-hop peeling chain retaining ~39% at each hop.,0.745
+bc1q5bed5ebf3db64bc8eaf9f8bc4eaf046ea78993,criminal,peeling_chain,cluster_peel_10,Wallet in a 4-hop peeling chain retaining ~39% at each hop.,0.815
+bc1qc4dd7fceeafccb5fb11fc15cbddfebddf5373c,criminal,peeling_chain,cluster_peel_10,Wallet in a 4-hop peeling chain retaining ~39% at each hop.,0.77
+bc1q93fb7fbe492f77f0156eebcbf2ee7fe07c9a8c,criminal,peeling_chain,cluster_peel_10,Wallet in a 4-hop peeling chain retaining ~39% at each hop.,0.764
+bc1q9dbe36ca9b07fcc89c8108f8e712caead2b3db,criminal,peeling_chain,cluster_peel_11,Wallet in a 3-hop peeling chain retaining ~45% at each hop.,0.797
+bc1q1d3600bf6d33d7ecc824debab29d4bf7dbcb06,criminal,peeling_chain,cluster_peel_11,Wallet in a 3-hop peeling chain retaining ~45% at each hop.,0.776
+bc1qc75455000a51b9f37bd2f88d04e397dbdae3cf,criminal,peeling_chain,cluster_peel_11,Wallet in a 3-hop peeling chain retaining ~45% at each hop.,0.804
+bc1qe1a65bb1e5d41545c5b90bcafef94a39cc7e43,criminal,peeling_chain,cluster_peel_11,Wallet in a 3-hop peeling chain retaining ~45% at each hop.,0.779
+bc1qface6c7e8cc06372caedefca3f570ee8b15adf,criminal,peeling_chain,cluster_peel_11,Wallet in a 3-hop peeling chain retaining ~45% at each hop.,0.73
+bc1qf8ec6ef9d97bca72002c3a5c01b8dcfebe98c9,criminal,peeling_chain,cluster_peel_12,Wallet in a 3-hop peeling chain retaining ~41% at each hop.,0.758
+bc1q7ce19a1c641b0d9682f1f9dadf2c06bca42785,criminal,peeling_chain,cluster_peel_12,Wallet in a 3-hop peeling chain retaining ~41% at each hop.,0.783
+bc1qa7bebf508247407c2b1426f60bca6e4aeb1f6f,criminal,peeling_chain,cluster_peel_12,Wallet in a 3-hop peeling chain retaining ~41% at each hop.,0.732
+bc1qe0d7fe6acae2930e8abec6be5a7be91b81dffa,criminal,peeling_chain,cluster_peel_12,Wallet in a 3-hop peeling chain retaining ~41% at each hop.,0.762
+bc1q8dfe62c8bf29852796a8b0030baa076d62d9cd,criminal,peeling_chain,cluster_peel_12,Wallet in a 3-hop peeling chain retaining ~41% at each hop.,0.735
+bc1q530f6fa2a3abee9a9ba3ee9d5b2dd6904996e2,criminal,mixer,cluster_mixer_13,"Wallet routed through a mixing cluster with 1 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.634
+bc1qd0fbf9836bd42a37883b54dc033abeab41fb7d,criminal,mixer,cluster_mixer_13,"Wallet routed through a mixing cluster with 1 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.681
+bc1qded12afccd44278ab3956c8f70b6ca020eea6e,criminal,mixer,cluster_mixer_13,"Wallet routed through a mixing cluster with 1 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.633
+bc1qcca27fe6abe679b13eabab0ba8d23a75cebeda,criminal,mixer,cluster_mixer_13,"Wallet routed through a mixing cluster with 1 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.686
+bc1q60dfb1d5ca0131e3d4fd5bee520ecdbcf178c3,criminal,mixer,cluster_mixer_13,"Wallet routed through a mixing cluster with 1 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.648
+bc1qb75bc635cade6acfba8bcfbb1e948c2697b213,criminal,mixer,cluster_mixer_13,"Wallet routed through a mixing cluster with 1 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.623
+bc1q80542dbeddff9dc4d042eecf2e1b28cbaced28,criminal,mixer,cluster_mixer_13,"Wallet routed through a mixing cluster with 1 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.624
+bc1q48422ceadc2bc76c1ba2faeb128eff5992881a,criminal,mixer,cluster_mixer_13,"Wallet routed through a mixing cluster with 1 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.624
+bc1qf0c69d3e03f2b9b9fee1f1ccef92e0c7ec00ec,criminal,mixer,cluster_mixer_13,"Wallet routed through a mixing cluster with 1 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.628
+bc1q6acba4efb80839539e7ba2877fabeceea78e18,criminal,mixer,cluster_mixer_14,"Wallet routed through a mixing cluster with 1 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.701
+bc1qe8d8e8d5c1d4bf8d6bbe6a9349913fb1c1f721,criminal,mixer,cluster_mixer_14,"Wallet routed through a mixing cluster with 1 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.692
+bc1qb61a1cdee9ff9a15d4a39a0dbcad9c81d8126c,criminal,mixer,cluster_mixer_14,"Wallet routed through a mixing cluster with 1 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.64
+bc1qe2ceafdbeba0e03be8b6bf38861cfdbab26f3f,criminal,mixer,cluster_mixer_14,"Wallet routed through a mixing cluster with 1 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.635
+bc1q3ac1ce0c6ec9ffbf1ebb95ba8547700bb9f7bb,criminal,mixer,cluster_mixer_14,"Wallet routed through a mixing cluster with 1 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.707
+bc1q0df54cdcfdbaba49da8cfc1ef1afbab7f3eba4,criminal,mixer,cluster_mixer_14,"Wallet routed through a mixing cluster with 1 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.687
+bc1q779244eee02bd2a5423ccf828d3c6d0d012dd0,criminal,mixer,cluster_mixer_14,"Wallet routed through a mixing cluster with 1 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.655
+bc1q922efaa13a8f07ff72cdb65d52cda5c67e0258,criminal,mixer,cluster_mixer_14,"Wallet routed through a mixing cluster with 1 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.69
+bc1qd20c412c4d4e683dd0b1e211a3c9a04ad3e8a3,criminal,mixer,cluster_mixer_14,"Wallet routed through a mixing cluster with 1 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.713
+bc1q86d4bfaa57eee9202db3fbdca1bcd2d2b6fd8b,criminal,mixer,cluster_mixer_15,"Wallet routed through a mixing cluster with 2 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.625
+bc1q25e788bc1f1d9004e408cbfd8c67533e14b3a6,criminal,mixer,cluster_mixer_15,"Wallet routed through a mixing cluster with 2 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.628
+bc1qc302d27410b5a7d87bd1d2fe7612bc9aeef6ee,criminal,mixer,cluster_mixer_15,"Wallet routed through a mixing cluster with 2 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.71
+bc1qc626a11ffceeefb4a3efac1f12b98ba1a45e5d,criminal,mixer,cluster_mixer_15,"Wallet routed through a mixing cluster with 2 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.696
+bc1qcea74d6acd91428d092f5fa23e9ec3ec38fc03,criminal,mixer,cluster_mixer_15,"Wallet routed through a mixing cluster with 2 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.658
+bc1q9a66f8bfcfa51bd8e912ccd41fdebc6fbde9d5,criminal,mixer,cluster_mixer_15,"Wallet routed through a mixing cluster with 2 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.649
+bc1qb5065434109c789faac44b5de053561cfbc8fa,criminal,mixer,cluster_mixer_15,"Wallet routed through a mixing cluster with 2 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.693
+bc1q296bc49298335d3cb533f2d8addda94a3fed1d,criminal,mixer,cluster_mixer_15,"Wallet routed through a mixing cluster with 2 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.673
+bc1q6e1fe4f64cfdef4ee9f47424cde7a14aeafb55,criminal,mixer,cluster_mixer_15,"Wallet routed through a mixing cluster with 2 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.665
+bc1q2bbc12a532067b2c95ad3b2e01ac69caf0fdfc,criminal,mixer,cluster_mixer_15,"Wallet routed through a mixing cluster with 2 intermediate hop wallet(s), amounts decorrelated between input and output legs.",0.711
+bc1q7ec1fb81b18f39de800f3e0b697b89d9f5b0b5,criminal,rapid_passthrough,cluster_rapid_16,Wallet forwarded the large majority of received funds within hours (evasive delay).,0.84
+bc1qec9c98f02bbc9e7cea7fccf917cb6cdc9f1d1f,criminal,rapid_passthrough,cluster_rapid_16,Wallet forwarded the large majority of received funds within hours (evasive delay).,0.823
+bc1q8d1a9ca7ba1c734de92c26d34febf504cdda7d,criminal,rapid_passthrough,cluster_rapid_16,Wallet forwarded the large majority of received funds within hours (evasive delay).,0.751
+bc1q9bb02edcd6eb6cf28a33d724f6b3ed2fd362b5,criminal,rapid_passthrough,cluster_rapid_17,Wallet forwarded the large majority of received funds within hours (evasive delay).,0.767
+bc1q4d2e0d66a9b1dd2dc5e9bdaf8b494af6d0c78b,criminal,rapid_passthrough,cluster_rapid_17,Wallet forwarded the large majority of received funds within hours (evasive delay).,0.808
+bc1qec76d5da0f12d9f7c5bba6b69df6a93a51beed,criminal,rapid_passthrough,cluster_rapid_17,Wallet forwarded the large majority of received funds within hours (evasive delay).,0.797
+bc1q5f0fbbdf2ebbeb8b438946e6b1ff5cdef3ed2f,criminal,rapid_passthrough,cluster_rapid_17,Wallet forwarded the large majority of received funds within hours (evasive delay).,0.761
+bc1qf7fcf2eed4c7afe0afcae8c189e4db92f13ee9,criminal,rapid_passthrough,cluster_rapid_17,Wallet forwarded the large majority of received funds within hours (evasive delay).,0.824
+bc1q1412f1ebcc7ac5eba95d8ada1a7a33bdb07cc6,criminal,rapid_passthrough,cluster_rapid_18,Wallet forwarded the large majority of received funds within hours (evasive delay).,0.826
+bc1qd4bd6d7bab2c04e4eabeccd11f9e1dc25c5bf0,criminal,rapid_passthrough,cluster_rapid_18,Wallet forwarded the large majority of received funds within hours (evasive delay).,0.78
+bc1q6c9ad03370c4fcd5c4abc2e8ba5fac1647adbd,criminal,rapid_passthrough,cluster_rapid_18,Wallet forwarded the large majority of received funds within hours (evasive delay).,0.841
+bc1q1c962c6d7d1ecc305bed6f0f4baa91b6be7171,criminal,rapid_passthrough,cluster_rapid_18,Wallet forwarded the large majority of received funds within hours (evasive delay).,0.777
+bc1q55d2bec3c6ec7ecaaa63ff7d91df4deaaeee59,criminal,rapid_passthrough,cluster_rapid_19,Wallet forwarded the large majority of received funds within hours (evasive delay).,0.795
+bc1qfab1bcf5ae2f9df48a2dbde267d8d5abadff8e,criminal,rapid_passthrough,cluster_rapid_19,Wallet forwarded the large majority of received funds within hours (evasive delay).,0.849
+bc1qabddd9893aa7b926494fd7ee5156df3ea9b5fb,criminal,rapid_passthrough,cluster_rapid_19,Wallet forwarded the large majority of received funds within hours (evasive delay).,0.8
+bc1q1d547a7fecdeabdb42a02cd4723d51dd4218eb,criminal,rapid_passthrough,cluster_rapid_19,Wallet forwarded the large majority of received funds within hours (evasive delay).,0.752
+bc1q3daac60eac1e42ae7db8afddfd9cb258ac4904,criminal,rapid_passthrough,cluster_rapid_19,Wallet forwarded the large majority of received funds within hours (evasive delay).,0.759
+bc1qb7ce5012ff97ed3beafe3b9caede72dfe14abc,criminal,rapid_passthrough,cluster_rapid_20,Wallet forwarded the large majority of received funds within hours (evasive delay).,0.836
+bc1q2aead003d89b769dbfcea6d0c77db7abb7fccd,criminal,rapid_passthrough,cluster_rapid_20,Wallet forwarded the large majority of received funds within hours (evasive delay).,0.8
+bc1qeecf416deb1c9a38b1fee9b8956acb3baafbab,criminal,rapid_passthrough,cluster_rapid_20,Wallet forwarded the large majority of received funds within hours (evasive delay).,0.82
+bc1q6f0f7e6e5a5dac1b11bcdb08ddee4ee142443b,criminal,rapid_passthrough,cluster_rapid_20,Wallet forwarded the large majority of received funds within hours (evasive delay).,0.816
+bc1qddf1bf0ddd9f8aeeafe713ebaed4c1a98889dc,criminal,rapid_passthrough,cluster_rapid_20,Wallet forwarded the large majority of received funds within hours (evasive delay).,0.771
+bc1qf5cdedeb8caf1b113e12114a87e837bd2b8c12,criminal,circular,cluster_circular_21,Wallet is part of a 3-hop circular transaction loop that returns funds to the originating wallet.,0.714
+bc1qd88d9dc3d9bc64f87acdc95da1453debe0b2dc,criminal,circular,cluster_circular_21,Wallet is part of a 3-hop circular transaction loop that returns funds to the originating wallet.,0.708
+bc1qc4026eeb97b4dd89eab62dfec6bb1b0afb6fdb,criminal,circular,cluster_circular_21,Wallet is part of a 3-hop circular transaction loop that returns funds to the originating wallet.,0.739
+bc1q068d7c24afceedea1aeb2abeb09dc6e12e4c12,criminal,circular,cluster_circular_22,Wallet is part of a 5-hop circular transaction loop that returns funds to the originating wallet.,0.746
+bc1q5bf6dfbecda99a4f22c2cec55aed6ef9edd3c8,criminal,circular,cluster_circular_22,Wallet is part of a 5-hop circular transaction loop that returns funds to the originating wallet.,0.752
+bc1qdb5b163b729ca8854cbcadeb4cf7e6a03bd546,criminal,circular,cluster_circular_22,Wallet is part of a 5-hop circular transaction loop that returns funds to the originating wallet.,0.758
+bc1q4efd1ff359aafb65520fe006f5390dae0cef2b,criminal,circular,cluster_circular_22,Wallet is part of a 5-hop circular transaction loop that returns funds to the originating wallet.,0.751
+bc1q7daaacd09cf35ca79eddabbd711c2ac0e4d5a5,criminal,circular,cluster_circular_22,Wallet is part of a 5-hop circular transaction loop that returns funds to the originating wallet.,0.749
+bc1qaaf1c0afa91c5f8983cde84a6cbf8b60c78eca,criminal,circular,cluster_circular_23,Wallet is part of a 3-hop circular transaction loop that returns funds to the originating wallet.,0.778
+bc1q76e3e93a0dab6559cd8acbd8cfbb8f3bcce5b9,criminal,circular,cluster_circular_23,Wallet is part of a 3-hop circular transaction loop that returns funds to the originating wallet.,0.724
+bc1q694bf3310e225a2fb68191a42fabd975b0d3ed,criminal,circular,cluster_circular_23,Wallet is part of a 3-hop circular transaction loop that returns funds to the originating wallet.,0.733
+bc1q374a17d1ade5fffad8ff49b9e3bee9e6ccad6c,criminal,dormant_activation,cluster_dormant_24,Wallet was dormant for 24 days then processed 5 transactions in a short burst.,0.581
+bc1qe86c99d3b702b9aef9d7b38aa575fc9db37eee,criminal,dormant_activation,cluster_dormant_24,Counterparty wallet involved in a dormant-reactivation burst.,0.528
+bc1qd8b468dfd6c97fcb52ed8efbdcb0bed5093963,criminal,dormant_activation,cluster_dormant_24,Counterparty wallet involved in a dormant-reactivation burst.,0.613
+bc1qbcd93cdbcacaa03acf6bba581339eab5e7e6ec,criminal,dormant_activation,cluster_dormant_24,Counterparty wallet involved in a dormant-reactivation burst.,0.583
+bc1qed69f2d2c7b3a16ee1cc321da3e8ca7bb87742,criminal,dormant_activation,cluster_dormant_25,Wallet was dormant for 44 days then processed 4 transactions in a short burst.,0.59
+bc1qe8dea50ffcd792a1c4aa5cb6d7dcd1dea4e5f4,criminal,dormant_activation,cluster_dormant_25,Counterparty wallet involved in a dormant-reactivation burst.,0.591
+bc1qbabcb07d2fc68fcefb1dbfe55186a7efe15663,criminal,dormant_activation,cluster_dormant_25,Counterparty wallet involved in a dormant-reactivation burst.,0.584
+bc1qac551f5e5c9fddb7ad6d8f9b84ab035e557b3a,criminal,dormant_activation,cluster_dormant_25,Counterparty wallet involved in a dormant-reactivation burst.,0.547
+bc1qf5ede8460e1ec56e53bfdfec2ade98c3167023,criminal,dormant_activation,cluster_dormant_25,Counterparty wallet involved in a dormant-reactivation burst.,0.544
+bc1q3e510bdaa5de25cb58a940bee292669fcb7b1f,criminal,dormant_activation,cluster_dormant_25,Counterparty wallet involved in a dormant-reactivation burst.,0.573
+bc1qd5e9dbd5c9d706ce23e71d2bbaa6dbdc125f7e,criminal,dormant_activation,cluster_dormant_25,Counterparty wallet involved in a dormant-reactivation burst.,0.58
+bc1qe40bf17daaabbedfac5db56aa455f215daadbc,criminal,dormant_activation,cluster_dormant_26,Wallet was dormant for 45 days then processed 5 transactions in a short burst.,0.568
+bc1qaea71bf1a6aa7bbdfefeeebe071cfa8eda15ed,criminal,dormant_activation,cluster_dormant_26,Counterparty wallet involved in a dormant-reactivation burst.,0.611
+bc1qe502d1e3300f7b22bf6f8b3ac455d69caf1222,criminal,dormant_activation,cluster_dormant_26,Counterparty wallet involved in a dormant-reactivation burst.,0.62
+bc1qb2d7e6a9e6ce4bd5f4cce5abe15e77b5dcdcea,criminal,dormant_activation,cluster_dormant_26,Counterparty wallet involved in a dormant-reactivation burst.,0.593
+bc1q7dda49badba97a82595bcc7bf4cccc42eb56dc,criminal,dormant_activation,cluster_dormant_26,Counterparty wallet involved in a dormant-reactivation burst.,0.553
+bc1qbbea5a7de7baa9b6c60b4680ca5eae8bec5c7c,criminal,dormant_activation,cluster_dormant_27,Wallet was dormant for 44 days then processed 4 transactions in a short burst.,0.595
+bc1qd2b79f43eaf46affaefcb5bb3f7d34b3e23ebf,criminal,dormant_activation,cluster_dormant_27,Counterparty wallet involved in a dormant-reactivation burst.,0.572
+bc1qee1b4b5d5bcfb2de09feec9aefca5c5baeeebc,criminal,dormant_activation,cluster_dormant_27,Counterparty wallet involved in a dormant-reactivation burst.,0.557
+bc1qcd76f40f46f6ae149825acc1730bcbeff82d1e,criminal,dormant_activation,cluster_dormant_27,Counterparty wallet involved in a dormant-reactivation burst.,0.616
+bc1qb83de354bf77b2f63096eaf6d144fee5d572e0,criminal,dormant_activation,cluster_dormant_27,Counterparty wallet involved in a dormant-reactivation burst.,0.575
+bc1q58fceb100c2dc505d39e246e173afc1c6bd78f,criminal,dormant_activation,cluster_dormant_27,Counterparty wallet involved in a dormant-reactivation burst.,0.599
+bc1q38b2f8e5abebc0442abffcedb420f7d50e0172,criminal,structuring,cluster_structuring_28,Source wallet split 3.84 BTC into 4 sub-threshold transfers to distinct wallets.,0.585
+bc1qc5752dffbd68152eed709c4b187be3b776683b,criminal,structuring,cluster_structuring_28,Receiver wallet in a structuring/smurfing distribution.,0.583
+bc1q201ada48eab95ac6c317f3f65abbf6572ad014,criminal,structuring,cluster_structuring_28,Receiver wallet in a structuring/smurfing distribution.,0.603
+bc1qd69e2acdecb6c8a8f5cd8afec3f69dbd8dbc3f,criminal,structuring,cluster_structuring_28,Receiver wallet in a structuring/smurfing distribution.,0.63
+bc1qc56d4beaab332f3dcfbb463aed9ffde26ea8dc,criminal,structuring,cluster_structuring_28,Receiver wallet in a structuring/smurfing distribution.,0.621
+bc1qd1d8c559d764a424f5af002cd48cb10c7da666,criminal,structuring,cluster_structuring_29,Source wallet split 4.814 BTC into 4 sub-threshold transfers to distinct wallets.,0.626
+bc1q5bb5662fbfbabb5d3960dde373edd77db261b9,criminal,structuring,cluster_structuring_29,Receiver wallet in a structuring/smurfing distribution.,0.606
+bc1qa84fbd724bfc3c380e467eb2989cccdfb10d9e,criminal,structuring,cluster_structuring_29,Receiver wallet in a structuring/smurfing distribution.,0.562
+bc1q6bffb4eec5edceafc3f25e4e142f03dec0cc99,criminal,structuring,cluster_structuring_29,Receiver wallet in a structuring/smurfing distribution.,0.596
+bc1q1ff8eb4eccf4ba8fb1154e2c60b791aaca79da,criminal,structuring,cluster_structuring_29,Receiver wallet in a structuring/smurfing distribution.,0.631
+bc1qe1c561925a4857ad3b06df0d46e78ce7ef94cc,criminal,structuring,cluster_structuring_30,Source wallet split 3.608 BTC into 4 sub-threshold transfers to distinct wallets.,0.637
+bc1qfe0e4cd03bbead4e0d3bfb705cedaa5d9ab1ed,criminal,structuring,cluster_structuring_30,Receiver wallet in a structuring/smurfing distribution.,0.558
+bc1q4cb9b4bab94af88fa44ab5052e2eff4bcebc0e,criminal,structuring,cluster_structuring_30,Receiver wallet in a structuring/smurfing distribution.,0.602
+bc1qcdae09e44a76ca5c90fbdbb3eefcaaabdb6b82,criminal,structuring,cluster_structuring_30,Receiver wallet in a structuring/smurfing distribution.,0.578
+bc1q2bf3ec09d2f19fcbd32d0ca4e14f626142dd45,criminal,structuring,cluster_structuring_30,Receiver wallet in a structuring/smurfing distribution.,0.557
+bc1q239e85597ea70fc284ff57dfa18be25cbec2ac,criminal,structuring,cluster_structuring_31,Source wallet split 3.465 BTC into 4 sub-threshold transfers to distinct wallets.,0.583
+bc1q1c3eca8bdda9ebdddd4bfafd28d025ecaac73e,criminal,structuring,cluster_structuring_31,Receiver wallet in a structuring/smurfing distribution.,0.605
+bc1q462daa3b3af6628ef00ce8a691a901a301fc1c,criminal,structuring,cluster_structuring_31,Receiver wallet in a structuring/smurfing distribution.,0.566
+bc1qa9c36f5ab739c5ff4d42e8efcfccef9cbcb416,criminal,structuring,cluster_structuring_31,Receiver wallet in a structuring/smurfing distribution.,0.587
+bc1q2ee89368afac2b11d6c3ad4d73a5ede87e1eac,criminal,structuring,cluster_structuring_31,Receiver wallet in a structuring/smurfing distribution.,0.567

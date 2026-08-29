@@ -1,0 +1,12 @@
+pandas
+lxml
+faker
+geoip2
+fastapi
+uvicorn[standard]
+scikit-learn
+xgboost
+shap
+networkx
+pyarrow
+pydantic

@@ -1,0 +1,401 @@
+ip_address,country,asn,isp,hosting_provider,is_vpn,is_tor_exit,is_cloud_provider,latitude,longitude
+216.205.10.74,HN,AS42905,Taylor Inc,,False,True,False,56.3957,-133.3251
+208.244.25.77,BW,AS8296,Hall PLC,,False,True,False,-82.8768,121.3161
+58.217.105.169,GN,AS2639,Lawrence-Pacheco,,False,True,False,-88.2555,-94.2836
+216.228.82.113,DE,AS49598,Bernard LLC,,False,True,False,-62.5631,-130.2075
+150.3.94.220,UY,AS19024,Roman-Blair,,False,True,False,53.9426,-112.9845
+146.195.110.208,YE,AS17049,"Mcclure, Ward and Lee",,False,True,False,-71.3289,-155.3982
+217.66.170.137,BR,AS15628,Delacruz Group,,False,True,False,-15.382,63.4228
+193.83.71.101,MN,AS10144,Clark-Adams,,False,True,False,83.9557,-141.6661
+200.250.175.183,DK,AS49265,Gray-Mayo,,False,True,False,81.7986,119.0101
+35.148.124.195,GT,AS7717,Trujillo Group,,False,True,False,-18.1289,-144.4653
+6.132.117.214,GH,AS45348,"Porter, Wilkerson and Day",,False,True,False,-51.6482,-37.7935
+80.208.194.47,AE,AS49540,"Patterson, Silva and Cox",,False,True,False,-52.8669,93.5498
+131.3.244.101,CG,AS59469,Burton Ltd,,False,True,False,23.3227,140.1947
+119.125.33.224,SM,AS36741,Maddox-Valencia,,False,True,False,-86.9181,-118.5005
+197.17.58.159,BA,AS6697,Rodriguez-Graham,,False,True,False,31.7955,-178.2577
+197.13.181.219,SC,AS39698,Romero Inc,,False,True,False,77.8527,-19.7737
+205.151.94.180,DE,AS28651,Farmer-Ryan,,False,True,False,52.3657,-179.693
+208.159.141.176,CG,AS3082,Koch-Decker,,False,True,False,-7.4523,-51.445
+69.10.91.1,BS,AS2952,"Tucker, Jones and Hodges",,False,True,False,-56.2414,-111.0704
+213.72.184.85,IN,AS7140,"Brennan, Henderson and Lewis",,False,True,False,54.7662,-72.0078
+219.243.15.142,OM,AS15328,"Hayes, Wright and Brown",,False,True,False,-84.3537,135.8458
+215.12.5.86,AF,AS16247,Zimmerman Inc,,False,True,False,-28.5439,-143.8147
+18.68.118.162,SG,AS34118,Ramirez Group,,False,True,False,-32.4912,109.499
+62.64.61.254,HN,AS40453,Aguirre-Lee,,False,True,False,-63.9803,173.7887
+154.79.127.239,PT,AS2739,"Brown, Valdez and Lucas",,False,True,False,-73.7294,36.1557
+211.127.33.196,HU,AS37781,Lee Group,,False,True,False,-52.3701,46.496
+107.255.53.11,BO,AS14031,Morton-Chase,,False,True,False,-63.7178,-152.8406
+198.20.30.57,BW,AS47925,Martin Group,,False,True,False,39.2137,-65.2453
+170.168.150.162,MU,AS43590,Galloway LLC,,False,True,False,32.1404,-26.858
+191.146.207.239,DE,AS46962,Phillips Inc,,False,True,False,65.4725,111.0888
+35.168.152.138,BE,AS36713,"Woods, Calhoun and Schmidt",,False,True,False,-74.7315,92.6383
+18.49.83.165,UG,AS28493,Leonard and Sons,,False,True,False,18.3877,-115.6364
+209.69.144.79,VN,AS15446,Barnes PLC,DigitalOcean,True,False,False,61.7269,100.6668
+169.205.18.149,SV,AS39618,"Edwards, Baker and Anderson",GCP,True,False,False,83.2753,-18.9403
+132.164.139.224,AG,AS54046,Howell-Hart,AWS,True,False,False,-63.1615,-140.6685
+216.124.133.149,CO,AS50729,Ibarra-Suarez,Azure,True,False,False,9.1942,-26.9986
+116.215.28.54,VA,AS46753,"Rice, Contreras and Spencer",DigitalOcean,True,False,False,88.0771,-124.3874
+105.182.107.90,CH,AS23298,"Moore, Campbell and Clark",GCP,True,False,False,2.0412,-70.6945
+201.14.81.203,SD,AS11189,King-Odonnell,Azure,True,False,False,-76.3638,-130.4476
+216.218.144.126,BD,AS63731,Cook and Sons,GCP,True,False,False,81.0238,-39.3638
+59.95.56.242,TJ,AS7698,Rodriguez Ltd,AWS,True,False,False,-49.9885,112.9116
+20.189.47.46,NR,AS25898,Williams LLC,AWS,True,False,False,-79.2908,12.0974
+38.148.43.176,MH,AS24526,"Henson, Russell and Oliver",GCP,True,False,False,-48.5124,-52.9026
+8.181.77.55,NG,AS40565,White LLC,GCP,True,False,False,20.5184,179.6537
+195.17.53.132,DJ,AS53895,"Rodriguez, Brennan and Garrison",AWS,True,False,False,-30.2909,-72.8552
+142.144.236.174,GR,AS48823,Keller Group,DigitalOcean,True,False,False,-1.8829,-30.4261
+14.59.165.226,MG,AS36142,"Hicks, Frazier and Anthony",AWS,True,False,False,-1.1076,-165.1821
+24.91.223.249,EE,AS64774,"Estes, Baker and Rodriguez",DigitalOcean,True,False,False,26.6523,5.5894
+195.190.222.9,UZ,AS6164,"Wilson, Lam and Lee",OVH,True,False,False,-78.0851,54.1066
+44.156.57.62,MM,AS20213,Jones-Beck,Hetzner,True,False,False,-1.3626,154.554
+179.252.238.58,WS,AS41535,Hunter-Estrada,GCP,True,False,False,-2.4409,36.0371
+212.18.189.222,FI,AS38837,Ortega-Gray,Azure,True,False,False,-43.2849,150.4521
+208.3.83.81,KI,AS47174,Clark-Floyd,AWS,True,False,False,72.8495,171.4924
+156.76.88.154,GQ,AS4003,Dixon Ltd,Hetzner,True,False,False,-44.4488,173.7178
+109.92.238.93,BW,AS15935,Chambers and Sons,GCP,True,False,False,-36.5465,-100.8899
+94.104.162.64,VA,AS6229,Gibson Ltd,Azure,True,False,False,64.5305,-75.6134
+202.253.31.1,MZ,AS57785,Hernandez Ltd,AWS,True,False,False,-88.5116,-122.7764
+157.187.47.117,BE,AS25911,"Wright, Charles and Bryant",GCP,True,False,False,34.7267,178.4031
+198.104.157.56,TW,AS30714,Salazar-Ball,Hetzner,True,False,False,45.5004,49.1047
+213.23.210.81,CH,AS55664,Cole-Walton,GCP,True,False,False,81.1709,-31.1196
+215.167.230.243,IS,AS11659,Jones-Mitchell,GCP,True,False,False,-17.062,0.3068
+170.82.130.243,CU,AS24283,Hall Ltd,Azure,True,False,False,-48.9817,-65.1349
+117.75.74.72,SR,AS44920,Perry-Clark,GCP,True,False,False,22.7814,29.0988
+199.10.0.23,TR,AS46994,Woods-Bender,Hetzner,True,False,False,-9.8418,29.3725
+183.14.167.41,RU,AS43469,Nelson Group,AWS,True,False,False,-82.2087,28.7661
+188.240.41.131,RS,AS40920,Pittman and Sons,Hetzner,True,False,False,77.0358,106.7554
+4.55.129.71,BS,AS12215,"Patterson, Camacho and White",OVH,True,False,False,-20.1648,23.5298
+148.235.10.174,LU,AS48784,Ramirez-Bean,Azure,True,False,False,23.1629,-44.5628
+120.106.171.219,MG,AS11708,Santos Ltd,DigitalOcean,True,False,False,-79.1933,-163.3409
+65.77.231.253,VU,AS25867,Allen Group,GCP,True,False,False,89.7065,-118.5876
+199.238.24.239,ME,AS61646,Wang-Jackson,Hetzner,True,False,False,73.0068,-118.5106
+12.221.98.224,TT,AS46099,Hickman PLC,OVH,True,False,False,10.7457,32.9522
+215.197.108.18,CA,AS15392,"Barton, Jefferson and Burke",Hetzner,True,False,False,-57.5045,123.8327
+99.109.81.115,HR,AS22252,Jones-Holland,AWS,True,False,False,-86.6037,45.5173
+151.46.22.187,ZW,AS16010,Zimmerman-Graham,AWS,True,False,False,50.0553,169.2117
+191.120.207.195,PT,AS53759,Petersen-Vargas,GCP,True,False,False,-3.482,-48.2008
+111.54.124.40,HN,AS27290,Hudson-Barnett,GCP,True,False,False,0.3008,-164.5918
+162.232.208.232,RU,AS5337,Kelly LLC,Azure,True,False,False,1.359,-29.8595
+202.141.115.19,TH,AS60843,Black and Sons,OVH,True,False,False,-67.0184,-50.423
+215.176.187.209,FM,AS58433,Brewer-Henry,Hetzner,True,False,False,-85.3713,-130.0424
+143.146.79.208,KP,AS21622,"Perkins, Kennedy and Schmidt",Azure,False,False,True,24.2203,115.4876
+157.10.41.149,IR,AS43954,King-Martinez,DigitalOcean,False,False,True,-38.3035,-10.5915
+43.217.126.190,FI,AS26928,Rodgers LLC,Hetzner,False,False,True,68.266,101.6623
+211.55.130.135,FI,AS31071,Perez-White,Azure,False,False,True,-86.2021,106.7616
+104.223.86.172,TG,AS18359,Terry-Martinez,Azure,False,False,True,41.7692,-124.9237
+62.10.153.120,QA,AS17162,Peterson-Sheppard,Hetzner,False,False,True,-22.2259,76.4789
+28.210.152.104,RW,AS37789,Ray Ltd,OVH,False,False,True,-75.6094,-98.5422
+25.185.5.67,BS,AS18219,Wilson Group,Hetzner,False,False,True,72.7572,140.0432
+220.44.14.139,PG,AS39311,Evans-Chapman,DigitalOcean,False,False,True,25.1131,-16.0502
+204.203.58.248,GE,AS59839,"Clark, Guerrero and Moore",OVH,False,False,True,-43.3423,116.3486
+90.37.38.227,PG,AS27175,"Wheeler, Carter and Hall",GCP,False,False,True,-14.1084,63.7562
+48.238.118.132,YE,AS15373,"Guerrero, Peck and Coleman",Azure,False,False,True,56.1799,-59.3063
+216.128.15.171,CV,AS34392,Brown LLC,DigitalOcean,False,False,True,69.7309,125.5907
+157.255.37.192,FM,AS6957,Lyons-Bender,AWS,False,False,True,44.3445,109.9004
+130.141.20.63,NR,AS57433,"Morris, Wright and Davis",AWS,False,False,True,64.4038,135.2092
+11.137.253.89,TR,AS11016,Hines and Sons,Hetzner,False,False,True,36.2991,98.6166
+216.230.168.159,EG,AS11484,"Graham, Olsen and Costa",Hetzner,False,False,True,36.1675,6.8102
+134.177.195.176,DK,AS28666,Jenkins-Simpson,OVH,False,False,True,87.8609,34.9912
+210.209.98.196,KW,AS5163,Morris-Cordova,DigitalOcean,False,False,True,18.4949,96.2718
+61.145.5.63,NG,AS26009,Lopez LLC,OVH,False,False,True,77.137,87.6264
+209.166.205.191,GA,AS31674,Dunn-Pennington,OVH,False,False,True,27.6059,80.2277
+79.80.166.79,KN,AS17476,Collins Inc,OVH,False,False,True,58.2439,39.0383
+71.66.242.111,PL,AS57412,Holland and Sons,AWS,False,False,True,43.7817,-23.308
+202.212.187.38,RO,AS45583,Sanchez-Arnold,Hetzner,False,False,True,12.9681,-77.6668
+205.23.145.175,BJ,AS8507,Barton-Dickerson,Hetzner,False,False,True,1.2346,92.5896
+164.134.130.43,RS,AS58985,Monroe-Carpenter,OVH,False,False,True,87.1515,82.8737
+119.191.220.193,LY,AS50209,Arnold-Daniels,GCP,False,False,True,32.2306,-7.2471
+8.244.137.112,TO,AS51370,Hall-Rowe,Hetzner,False,False,True,-78.2835,-9.1804
+220.51.11.170,MV,AS23293,"Sparks, Pearson and Hernandez",AWS,False,False,True,-80.0626,-112.2221
+199.169.251.53,BZ,AS20234,Garcia-Lozano,DigitalOcean,False,False,True,-85.8802,-102.6072
+162.120.67.120,BO,AS11365,Harrington-Baker,DigitalOcean,False,False,True,77.3049,33.3972
+218.131.155.249,GQ,AS1212,"James, Stewart and Higgins",Hetzner,False,False,True,40.9824,110.4558
+47.6.121.199,ZM,AS58399,"Mccall, Bright and Francis",Hetzner,False,False,True,26.4933,-127.1488
+202.51.117.175,PA,AS18261,Benson Inc,OVH,False,False,True,-77.6544,-5.8527
+109.255.89.94,NR,AS50935,Sanchez Group,Azure,False,False,True,61.9152,-83.3327
+88.123.155.22,VN,AS34271,"Allen, Durham and Thomas",AWS,False,False,True,33.789,162.4724
+128.153.247.172,PT,AS58050,Byrd-Moore,Hetzner,False,False,True,28.5759,5.5241
+221.147.240.87,FM,AS20558,Bryant-Turner,Hetzner,False,False,True,13.2653,79.4204
+86.249.47.212,TR,AS34270,Haney-Phillips,OVH,False,False,True,86.6922,32.4966
+131.35.138.120,UZ,AS14035,"Crawford, Strong and Mitchell",Azure,False,False,True,-28.2281,145.9155
+140.43.31.94,VN,AS25504,Byrd-Le,,False,False,False,86.9477,-106.5672
+209.66.243.35,KR,AS50971,Johnson-Diaz,,False,False,False,-54.7244,-131.61
+154.151.154.72,EC,AS11587,Anderson PLC,,False,False,False,8.2091,104.9992
+196.168.126.85,IE,AS36348,Coffey-Phillips,,False,False,False,0.9232,-118.1687
+174.144.34.155,TW,AS63488,Dalton Ltd,,False,False,False,16.6793,119.2049
+153.64.181.168,AL,AS52028,Herrera-Gibson,,False,False,False,-19.6266,133.8333
+165.241.142.88,CD,AS61452,"Hall, Johnson and Henson",,False,False,False,60.7016,-3.903
+210.5.223.188,ZW,AS35757,Blankenship-Turner,,False,False,False,19.6011,-117.3601
+66.97.174.250,KI,AS61194,Wilson-Young,,False,False,False,54.2966,-107.1659
+154.210.249.4,TZ,AS1037,"Barber, Mcclure and Pena",,False,False,False,41.3581,150.5258
+175.30.116.51,AU,AS40252,"Wood, Ramos and Sampson",,False,False,False,7.3578,-126.6594
+219.122.65.147,BH,AS22243,Hill-Donaldson,,False,False,False,32.0623,-130.7832
+208.174.245.213,BE,AS33021,Sanchez-Martinez,,False,False,False,61.5527,-69.8311
+22.161.8.126,TZ,AS2276,Li and Sons,,False,False,False,-1.803,-100.7825
+212.161.72.175,CO,AS8331,"King, Thompson and Guerrero",,False,False,False,-83.0797,-109.2387
+102.243.164.87,TZ,AS61889,Smith-Baker,,False,False,False,-55.9735,46.0015
+210.8.170.220,PY,AS24788,Strickland-Palmer,,False,False,False,-60.726,62.6686
+209.99.63.17,ZA,AS58587,"Boyd, Ellis and Maynard",,False,False,False,-73.6723,77.1515
+134.232.216.185,RW,AS55504,"Browning, Jones and Miller",,False,False,False,73.2886,-100.3639
+84.207.214.156,MU,AS53872,"Schmidt, Chavez and Jacobs",,False,False,False,-63.377,-118.5744
+200.220.47.1,NR,AS21153,Beasley-Gutierrez,,False,False,False,31.7352,34.0666
+186.0.101.102,NP,AS16692,Ortega-Brooks,,False,False,False,-49.0263,74.6206
+69.118.156.23,BW,AS4796,Davis-Rodgers,,False,False,False,-55.0724,118.6993
+53.24.235.113,SV,AS16785,Jenkins Ltd,,False,False,False,23.5312,-152.3801
+187.64.175.130,CA,AS58541,"Romero, Moore and Olson",,False,False,False,-60.9503,7.966
+216.234.7.227,TO,AS38182,Aguirre PLC,,False,False,False,76.8927,149.4096
+200.26.226.72,UZ,AS63059,"Gallegos, Adams and White",,False,False,False,-7.0576,2.442
+137.43.8.76,TM,AS6161,"Morales, Thomas and Schultz",,False,False,False,-81.7705,-130.738
+207.2.114.54,NL,AS6613,Peterson-Wood,,False,False,False,-2.9241,124.7245
+209.174.248.180,DE,AS48966,Webster Inc,,False,False,False,-68.1006,-33.9159
+191.138.138.107,UZ,AS32849,Perry-Lewis,,False,False,False,47.5319,-118.8947
+146.32.181.207,GD,AS54478,"Watkins, Rose and Parker",,False,False,False,-30.805,32.2054
+214.138.162.94,KI,AS5535,Saunders LLC,,False,False,False,-12.3021,-3.8407
+91.143.218.14,EC,AS50846,James Ltd,,False,False,False,-28.2301,88.5763
+193.181.85.102,BN,AS35911,Hensley-Williams,,False,False,False,-84.9691,66.8287
+29.188.178.102,TO,AS51189,Mckinney-Butler,,False,False,False,-59.0834,37.4501
+13.95.255.11,VN,AS9241,Collier-Gillespie,,False,False,False,-66.3428,54.4579
+89.160.248.65,SL,AS9414,Foster LLC,,False,False,False,1.1374,-61.0444
+161.56.217.148,SE,AS44237,"Wilson, Hicks and Bullock",,False,False,False,3.7847,8.4952
+199.75.158.0,GW,AS32148,Thomas and Sons,,False,False,False,-43.4267,143.4105
+18.105.75.69,EE,AS63052,"Snyder, Webster and Wolf",,False,False,False,30.5021,123.0592
+201.74.247.25,YE,AS37031,Hernandez-Jones,,False,False,False,28.7043,158.9723
+160.230.20.188,MH,AS11821,"Jones, Murray and Johnson",,False,False,False,8.9822,-25.8767
+37.199.106.254,VE,AS18370,"Hunter, Ford and Spencer",,False,False,False,-78.988,61.4489
+201.73.62.79,UY,AS35581,Mason-Rosario,,False,False,False,30.9364,-124.4329
+173.43.45.48,SD,AS58175,"Thompson, Wright and Kim",,False,False,False,27.9564,101.3572
+206.233.67.85,MR,AS40753,Hughes-Schroeder,,False,False,False,70.4938,-151.8865
+200.67.126.101,LS,AS28730,Grant Group,,False,False,False,-13.7249,-44.7108
+192.90.153.251,LT,AS64200,Aguilar and Sons,,False,False,False,3.9043,-13.4456
+202.200.174.183,CO,AS14880,"Fletcher, Miller and Hansen",,False,False,False,82.7364,-3.6505
+37.251.34.39,KH,AS61877,"Henderson, Cox and Cox",,False,False,False,-41.611,-65.0062
+175.241.241.1,FI,AS36343,Cooke and Sons,,False,False,False,-69.2862,-21.1978
+34.106.116.112,HR,AS50497,Walter-Williamson,,False,False,False,70.3221,22.2499
+74.152.49.148,WS,AS48836,Williams-Diaz,,False,False,False,-26.2385,58.4774
+222.93.158.45,HT,AS46211,"Allen, Sheppard and Mueller",,False,False,False,-37.9192,17.4831
+199.225.149.251,PL,AS14182,Strickland-Shaw,,False,False,False,22.3834,-92.9957
+20.109.194.193,ID,AS47723,Davidson LLC,,False,False,False,58.8584,-124.9226
+192.103.250.184,JM,AS21428,Hines LLC,,False,False,False,30.6132,95.6042
+18.239.81.75,GN,AS27148,Wilkerson-Arias,,False,False,False,21.373,-151.4079
+183.139.126.116,MV,AS45019,Brooks Inc,,False,False,False,-4.4537,-126.8052
+200.149.141.243,CU,AS43590,Mitchell Group,,False,False,False,-52.7431,71.8516
+178.137.4.126,AM,AS25472,Lewis-Hernandez,,False,False,False,73.445,103.3452
+146.112.65.154,GW,AS29711,Martinez-Allen,,False,False,False,81.5173,154.3689
+159.253.51.177,UG,AS59957,"Smith, Robertson and Allen",,False,False,False,-51.4589,-23.6245
+150.148.137.185,GY,AS34919,"Butler, Beck and Miller",,False,False,False,6.7988,-143.6649
+204.41.165.8,MW,AS30588,Williams-Hughes,,False,False,False,10.2076,-43.8226
+210.41.114.168,LY,AS8930,Quinn Ltd,,False,False,False,-62.1729,132.407
+194.136.156.134,BD,AS17246,Payne-Li,,False,False,False,-42.9999,69.4425
+213.213.56.168,CR,AS15725,Baldwin Group,,False,False,False,-80.0722,-22.4592
+76.196.29.29,BB,AS5196,Mahoney-Robertson,,False,False,False,55.7687,74.1546
+140.59.9.229,JO,AS23156,Atkins-Williams,,False,False,False,86.0215,-1.7993
+151.141.160.73,NZ,AS2378,Paul-Kline,,False,False,False,13.7892,2.0189
+126.254.187.98,MN,AS39555,"Adams, Miller and Coleman",,False,False,False,25.5902,143.4396
+52.142.186.100,CA,AS37301,Murphy LLC,,False,False,False,-7.7256,59.3992
+202.85.82.118,FM,AS16080,Bell-Williams,,False,False,False,4.6394,150.0959
+131.171.193.45,BO,AS39564,"Walsh, Cox and Owen",,False,False,False,-47.0539,-163.2815
+30.5.131.4,AU,AS15432,Jones Ltd,,False,False,False,8.3355,14.4281
+174.33.41.158,UY,AS1471,Shelton LLC,,False,False,False,9.8616,58.3381
+55.124.27.163,MY,AS5652,Banks-Wright,,False,False,False,-59.5464,-166.0879
+220.98.51.89,TJ,AS47389,Green LLC,,False,False,False,29.7955,-64.8034
+223.183.233.120,FR,AS42359,Taylor Inc,,False,False,False,31.3443,-87.3058
+210.207.46.133,KZ,AS4858,Contreras-Mckinney,,False,False,False,57.6387,111.076
+170.161.73.14,LC,AS16003,"Ho, Little and Leon",,False,False,False,46.5681,-59.6112
+8.142.53.189,GW,AS5417,Johnson-Spencer,,False,False,False,9.0288,70.9366
+210.194.70.249,BI,AS60337,Sanders-Love,,False,False,False,38.4907,102.2307
+161.46.21.58,CN,AS3058,Day-Cole,,False,False,False,48.8778,4.96
+21.210.164.90,CO,AS57337,Shaw-Oneill,,False,False,False,-56.6708,98.154
+106.151.106.171,LI,AS22654,"Perez, Meza and Stone",,False,False,False,-13.7514,-137.6624
+145.144.155.17,CN,AS5643,"Turner, Ferguson and Shaw",,False,False,False,-44.7321,137.7247
+218.205.199.151,TM,AS34695,Bryan Inc,,False,False,False,-68.1969,-155.5929
+195.15.1.245,CF,AS16597,Wang Group,,False,False,False,75.9222,163.0558
+126.148.79.215,BA,AS19250,Webb-Ballard,,False,False,False,19.0096,-20.3164
+131.213.157.126,DJ,AS44842,Perry-Marshall,,False,False,False,1.3197,145.6982
+109.27.235.128,ES,AS32812,Hester-Anderson,,False,False,False,9.4661,96.4779
+215.188.81.11,PT,AS15040,Adams and Sons,,False,False,False,-52.1834,-128.0246
+110.37.122.74,VE,AS36339,Wright-Grimes,,False,False,False,-47.1309,-4.2092
+203.176.152.247,DJ,AS9671,Ferrell-Owens,,False,False,False,-7.1768,87.0236
+89.42.225.70,SD,AS48405,Levy-Lewis,,False,False,False,4.7296,-153.8769
+111.135.134.20,JO,AS62309,"Smith, Rodriguez and Anderson",,False,False,False,-19.0061,16.3754
+153.163.33.29,BF,AS58827,"Hoffman, Cox and Roberts",,False,False,False,13.7097,90.7201
+164.121.188.99,VU,AS38423,"Carr, Anderson and Davis",,False,False,False,10.1797,2.045
+199.73.221.105,FJ,AS38762,"Hicks, Porter and Williams",,False,False,False,-53.2146,-1.2001
+180.196.31.53,UZ,AS31976,"Taylor, Velazquez and Flores",,False,False,False,15.4829,150.9812
+193.172.57.36,SD,AS16925,"Patel, Erickson and Evans",,False,False,False,-85.5341,17.7606
+189.84.76.66,TV,AS52420,Robles-Swanson,,False,False,False,78.9158,-165.6939
+215.72.8.187,WS,AS31996,Silva and Sons,,False,False,False,50.7225,157.7054
+207.10.161.59,CY,AS53920,"Allen, Armstrong and Graves",,False,False,False,-38.7867,-169.8331
+137.177.12.189,NG,AS27677,"Harris, Shaw and Carr",,False,False,False,36.5956,-146.563
+214.162.139.18,TJ,AS13478,Bolton-Mendoza,,False,False,False,11.1531,-11.5554
+122.189.21.242,ST,AS7181,Lowe-Dillon,,False,False,False,82.687,-38.0716
+215.227.124.26,IT,AS7352,"Evans, David and Hendrix",,False,False,False,-12.421,-68.7186
+202.162.83.42,QA,AS44187,Castro-Michael,,False,False,False,-16.5943,-25.4943
+56.76.232.211,MY,AS29249,Blevins-Ballard,,False,False,False,-12.0322,-157.4157
+174.80.237.23,LY,AS24219,Douglas-Burgess,,False,False,False,-32.5584,-71.5156
+216.177.31.131,CU,AS28759,Gilbert PLC,,False,False,False,-25.7682,-49.8313
+46.113.103.126,DZ,AS27941,Williams Group,,False,False,False,-1.3375,73.6199
+40.204.66.138,AF,AS31606,"Spence, Moore and Delgado",,False,False,False,37.6947,76.3282
+217.49.28.131,LI,AS57612,Brewer-Velez,,False,False,False,-65.9856,170.2002
+209.49.140.22,EC,AS48780,Khan-Thompson,,False,False,False,-80.2451,33.1348
+146.134.160.125,AZ,AS4550,Evans PLC,,False,False,False,-61.1967,-0.1256
+159.156.66.213,CR,AS45129,"Mcdonald, Lee and Rodriguez",,False,False,False,-46.3808,66.3778
+213.245.87.193,AL,AS43824,"Rogers, Phillips and Craig",,False,False,False,-38.1487,-85.7819
+192.22.124.227,NP,AS43348,"Murphy, Morales and Davis",,False,False,False,-52.2548,76.3312
+169.192.111.231,IL,AS7449,Young-Molina,,False,False,False,-1.5169,-17.8941
+203.130.237.115,IL,AS4972,"Ward, Young and Contreras",,False,False,False,34.9285,-15.2846
+116.249.196.2,FM,AS27386,Fowler LLC,,False,False,False,8.6618,149.9745
+72.140.100.20,QA,AS48724,Gibson PLC,,False,False,False,10.2942,43.2554
+207.196.65.130,TW,AS23236,"Pham, Petersen and Gill",,False,False,False,69.9377,-136.0462
+219.147.189.220,BO,AS53467,"Rodriguez, Poole and Leach",,False,False,False,-35.734,127.4669
+218.127.240.140,SK,AS57470,Wilson-Harris,,False,False,False,66.5375,82.4375
+7.144.89.58,BG,AS8161,Anderson-Perry,,False,False,False,61.3738,-149.0028
+217.220.134.105,RS,AS17295,Foster Inc,,False,False,False,-31.5076,130.4785
+86.12.194.204,ME,AS13556,Weaver Inc,,False,False,False,-71.4728,73.4413
+106.225.52.24,CR,AS13465,"Good, Brewer and Fisher",,False,False,False,12.6711,60.8065
+136.130.231.170,TD,AS36146,Wilson-Haney,,False,False,False,15.5109,103.9202
+46.64.142.118,AD,AS30400,Good Group,,False,False,False,56.1484,47.702
+215.89.104.116,HU,AS10186,Reed-Hill,,False,False,False,-59.7085,-162.7035
+208.128.43.157,GY,AS28648,Jones PLC,,False,False,False,-80.9869,59.6812
+200.49.216.52,HN,AS13025,"Williams, Gonzales and Fernandez",,False,False,False,-74.8484,-104.7653
+198.39.126.64,ES,AS19254,"Flores, Harper and Chambers",,False,False,False,-3.9221,-52.8131
+170.226.89.7,NG,AS31318,Hill-Hawkins,,False,False,False,68.8244,-85.9761
+201.251.132.4,BE,AS17371,David-Powers,,False,False,False,50.7845,-8.8807
+212.198.100.3,KG,AS58310,White-Medina,,False,False,False,-25.3156,-59.0191
+162.79.67.198,PL,AS61507,Hart Group,,False,False,False,59.5955,104.5372
+116.20.118.80,GA,AS5940,Lucas-Nielsen,,False,False,False,9.6104,-130.3588
+203.176.195.103,BF,AS30041,Bennett-Jacobs,,False,False,False,-79.384,-140.9242
+22.241.204.162,QA,AS53954,Booth LLC,,False,False,False,-8.6136,-171.7678
+1.60.16.222,AE,AS57449,Rocha-Dominguez,,False,False,False,-35.1014,32.9402
+50.29.164.84,MU,AS57096,Ferguson-Howard,,False,False,False,-19.7876,13.0827
+197.221.48.43,BZ,AS37066,"Harrison, Franco and Rocha",,False,False,False,9.5103,-12.0013
+142.41.90.210,SZ,AS7416,Smith PLC,,False,False,False,66.7749,130.925
+212.224.141.228,FJ,AS4315,Hall-Hudson,,False,False,False,-24.0374,88.0604
+201.89.170.115,IE,AS43738,Levy-May,,False,False,False,41.6932,67.4057
+54.138.13.236,DO,AS36427,Cortez Group,,False,False,False,-40.5951,111.0575
+199.17.81.88,BO,AS55789,"Williams, Smith and Taylor",,False,False,False,79.3027,-55.7501
+32.149.198.20,GM,AS1967,"Bryant, Brown and Little",,False,False,False,75.4957,79.4183
+208.54.43.29,SN,AS64504,"Jenkins, Smith and Bowen",,False,False,False,53.8111,-26.0853
+126.220.116.23,EE,AS7112,Hull PLC,,False,False,False,-50.0306,-50.6308
+48.39.158.160,MH,AS61710,Norton-Miller,,False,False,False,18.9922,66.4225
+215.58.56.255,KG,AS50385,"Clayton, Miller and Frey",,False,False,False,84.4547,-162.9895
+118.8.226.245,TG,AS56620,Brown-Smith,,False,False,False,-43.9946,-135.6082
+165.76.226.107,TM,AS16491,Jacobson Inc,,False,False,False,-28.3225,-66.4963
+197.230.233.140,IR,AS11899,Glass Ltd,,False,False,False,-14.7379,111.5374
+200.183.168.180,KW,AS27634,Ali PLC,,False,False,False,-51.2939,33.8335
+107.216.249.95,TN,AS32826,Rhodes-Fernandez,,False,False,False,13.0379,-104.8646
+203.216.138.63,BF,AS32546,Kim Inc,,False,False,False,1.4272,144.8975
+199.203.28.169,LR,AS15008,Walters Group,,False,False,False,41.6954,-57.5191
+188.3.127.121,NR,AS57665,Frazier Ltd,,False,False,False,12.025,-133.9933
+215.226.234.166,LC,AS27282,Miller and Sons,,False,False,False,12.0055,160.3229
+52.68.116.199,ML,AS60142,Davis LLC,,False,False,False,29.3829,13.2292
+133.150.71.34,ER,AS4842,Cole-Peters,,False,False,False,19.5335,-124.545
+69.244.195.204,UG,AS11789,"Mueller, Shields and Smith",,False,False,False,21.0813,28.1983
+47.137.23.239,TO,AS25836,"Jackson, James and Taylor",,False,False,False,-9.1657,-35.9002
+138.179.134.170,NZ,AS1141,Fisher-Washington,,False,False,False,-69.3516,13.8775
+175.251.179.162,UG,AS26586,"Gonzalez, Rodriguez and Torres",,False,False,False,16.2178,-1.6422
+218.139.155.17,OM,AS18380,Jordan-Colon,,False,False,False,84.7614,139.1123
+107.54.176.12,QA,AS61720,Thompson-Sanders,,False,False,False,-4.3321,-23.53
+202.251.101.79,TR,AS52384,Nguyen LLC,,False,False,False,15.4777,15.9662
+2.204.152.98,UA,AS52454,"White, Saunders and Johnson",,False,False,False,33.9158,-67.4459
+161.27.70.30,NE,AS30819,"Porter, Schultz and Allen",,False,False,False,86.8085,-97.245
+220.16.79.13,BN,AS19694,Ewing-Mendoza,,False,False,False,17.5903,106.8863
+197.172.87.4,ST,AS28722,Gibbs LLC,,False,False,False,54.1246,138.8047
+196.111.254.137,HU,AS46651,"Ortega, Jackson and Salazar",,False,False,False,61.1883,166.2985
+201.83.142.21,NR,AS63738,Smith LLC,,False,False,False,-30.407,94.1672
+205.196.172.73,PE,AS48874,Myers-Barton,,False,False,False,67.9984,88.6855
+96.50.77.231,RO,AS52338,Phillips Inc,,False,False,False,-58.8429,-103.9387
+157.36.43.122,GA,AS37422,"Webb, Alvarez and Kim",,False,False,False,31.4529,-8.7868
+105.215.99.166,AO,AS44376,Wong-Byrd,,False,False,False,-45.8815,-49.0502
+213.31.212.236,LS,AS48081,"Simmons, Murray and Salinas",,False,False,False,79.05,-80.9732
+59.168.23.68,MY,AS32894,Mclaughlin and Sons,,False,False,False,30.6819,137.9366
+141.191.56.43,GA,AS11144,Goodwin-Stokes,,False,False,False,-73.2057,129.9613
+21.251.147.50,MM,AS13445,Gonzalez-Wilson,,False,False,False,41.3949,103.3148
+220.111.187.154,VA,AS20445,Matthews-Bailey,,False,False,False,32.906,151.4441
+25.132.171.4,VE,AS15267,"Miller, Anderson and Wilson",,False,False,False,-8.0252,-117.2135
+101.72.96.37,SE,AS64485,Barnes-Taylor,,False,False,False,13.0014,47.1172
+124.177.100.118,TH,AS4832,Burns and Sons,,False,False,False,-39.7761,-11.1111
+187.125.63.182,AG,AS38957,Taylor-Ochoa,,False,False,False,60.7485,91.355
+223.188.55.235,NI,AS49217,"Larsen, Burns and Miller",,False,False,False,-81.7159,-61.6041
+142.99.213.166,SO,AS36533,Jackson-Ellis,,False,False,False,42.9597,115.132
+211.167.148.180,IQ,AS4994,"Morrow, Richardson and Carson",,False,False,False,-78.8303,56.9569
+221.154.222.2,CA,AS50019,"Greer, Potter and Evans",,False,False,False,-81.3482,61.4482
+133.145.33.40,OM,AS21552,Rowe and Sons,,False,False,False,-33.6613,135.6392
+221.179.139.106,DM,AS4746,"Taylor, Clark and Clark",,False,False,False,-74.0663,126.0563
+181.99.88.237,LI,AS4286,"Carter, Armstrong and Farley",,False,False,False,48.0872,-128.8764
+15.74.242.245,BH,AS39284,Camacho-Martinez,,False,False,False,-54.3811,-45.9556
+47.215.239.211,PS,AS32246,"Long, Thomas and Chen",,False,False,False,78.5272,42.3854
+133.245.67.214,NA,AS33954,"Brady, Neal and Wiley",,False,False,False,32.0564,82.0169
+178.251.4.55,ES,AS61252,Reid-Terry,,False,False,False,-72.9998,106.917
+155.127.69.198,GH,AS56883,Adams-Clayton,,False,False,False,0.6655,113.8351
+223.135.227.91,LV,AS35807,"Farmer, Williams and Sims",,False,False,False,33.368,-171.259
+2.161.198.110,OM,AS11317,Smith-Rubio,,False,False,False,-35.6906,-109.1797
+216.196.196.119,BW,AS4727,"Ward, Miller and Beck",,False,False,False,84.1908,-91.1344
+116.227.93.168,RS,AS63965,"Fischer, Patterson and Davis",,False,False,False,-64.4493,-179.4168
+121.15.196.232,UA,AS34281,Stone Group,,False,False,False,-87.5071,-175.6714
+211.219.231.127,NO,AS6250,"Anderson, Jones and Reyes",,False,False,False,-62.5049,-124.5941
+147.38.255.215,CU,AS56793,Ayala-Mullins,,False,False,False,-54.2588,164.4436
+208.69.108.208,VA,AS13178,"Martin, Bell and Lewis",,False,False,False,-49.3658,41.0351
+200.222.117.99,BT,AS5490,Taylor Inc,,False,False,False,68.2625,26.1756
+175.66.13.63,CU,AS39996,Hill Inc,,False,False,False,-23.3832,117.1026
+206.71.132.143,FM,AS5453,Abbott Ltd,,False,False,False,-9.0266,-69.7022
+205.130.89.27,AE,AS45250,Phillips-Brown,,False,False,False,-25.7524,85.6908
+159.249.41.11,DZ,AS57480,"Jones, Oneal and Smith",,False,False,False,6.9316,-10.095
+118.187.219.102,MM,AS16414,"Vega, Farmer and Best",,False,False,False,-70.4064,-171.0399
+216.99.210.97,GM,AS27461,Livingston Group,,False,False,False,45.9922,-26.193
+202.212.179.128,NO,AS8856,"Morales, Davidson and Medina",,False,False,False,-49.0152,-31.0356
+107.64.76.2,DE,AS62708,"Murphy, Willis and Hines",,False,False,False,84.44,165.291
+110.255.241.92,ZA,AS59345,Brown Inc,,False,False,False,26.6308,-117.7302
+177.194.203.98,KR,AS38334,"Harmon, Yang and Wilson",,False,False,False,-53.1675,-173.9062
+126.177.131.85,SK,AS17135,"Logan, Le and Jackson",,False,False,False,-55.9273,-35.7082
+196.30.15.144,LT,AS38940,Nelson-Brown,,False,False,False,64.7938,156.9041
+126.184.98.40,BG,AS39962,Villarreal-Jackson,,False,False,False,-47.7724,-43.0356
+4.236.52.6,GT,AS3604,"Hicks, Williams and Roy",,False,False,False,-24.3537,-155.3139
+137.154.252.186,EE,AS41591,Tran Ltd,,False,False,False,86.014,45.1472
+99.84.126.86,WS,AS6372,Nelson-Miller,,False,False,False,10.0749,-115.8971
+200.53.239.176,EE,AS28474,Brock Inc,,False,False,False,17.6224,-142.9954
+164.248.158.59,LR,AS44081,Tran Inc,,False,False,False,9.031,-72.2655
+185.185.160.1,SZ,AS39251,"Sanchez, Richardson and Bonilla",,False,False,False,-37.5417,113.4318
+90.62.8.24,AR,AS38042,Weaver Ltd,,False,False,False,-87.4244,-0.1389
+56.20.227.6,LK,AS35261,"Parker, Harris and Bird",,False,False,False,22.6935,84.156
+13.35.148.181,LC,AS21733,Davis-Morse,,False,False,False,49.5218,41.7582
+197.213.118.5,AE,AS62256,Carpenter PLC,,False,False,False,-54.1602,162.1026
+131.252.113.71,NZ,AS18089,"Brandt, Young and Green",,False,False,False,-5.4404,30.9649
+193.167.10.114,LB,AS14386,Nelson-Jones,,False,False,False,-35.5847,-106.9255
+211.97.140.93,DM,AS44891,Owens-Russell,,False,False,False,53.8612,12.3541
+123.180.239.15,IN,AS47936,Davis Ltd,,False,False,False,-8.3379,143.8956
+84.250.146.70,CY,AS21590,Dawson LLC,,False,False,False,16.3661,95.6616
+48.166.146.159,EC,AS16642,Crane Group,,False,False,False,59.2377,115.3439
+70.133.166.99,CU,AS18407,Smith and Sons,,False,False,False,-54.9114,-73.6281
+133.96.230.230,TV,AS26938,"Green, Hess and Johnson",,False,False,False,-72.6934,-73.8336
+212.31.15.116,BW,AS9577,Martinez-Dunlap,,False,False,False,-76.407,-89.8115
+220.163.212.74,SB,AS45019,Reyes Group,,False,False,False,-43.6124,10.0218
+6.51.41.164,IT,AS43303,Stephenson-Johnson,,False,False,False,76.2089,151.2371
+63.237.215.21,NG,AS20660,"Mendoza, Miller and Reyes",,False,False,False,22.5375,-72.9169
+196.255.32.150,ZM,AS30964,"Norton, Mayo and Casey",,False,False,False,6.3984,77.5286
+195.96.74.122,TM,AS21720,"Morris, Nelson and Johnson",,False,False,False,70.2872,-62.4144
+6.63.89.160,BG,AS61884,Moreno-Wang,,False,False,False,-27.5184,-94.3021
+79.111.12.36,IQ,AS50274,"Velasquez, Stark and Brown",,False,False,False,-31.1022,129.0723
+139.30.25.19,EE,AS62324,Watkins Ltd,,False,False,False,6.3101,137.5927
+54.129.245.214,TN,AS5754,"Thomas, Vaughan and Copeland",,False,False,False,42.1311,111.0509
+130.109.255.125,BW,AS1610,Hall and Sons,,False,False,False,-84.6506,102.6349
+140.228.202.219,CO,AS31034,Love-Sellers,,False,False,False,-3.1373,-148.0261
+73.16.214.86,CG,AS41708,"Valencia, Yu and Brooks",,False,False,False,87.7417,32.3837
+217.168.15.101,LI,AS37896,Daugherty Ltd,,False,False,False,27.271,163.2033
+181.147.17.121,KN,AS7552,"Steele, Mcfarland and Buchanan",,False,False,False,-30.0752,177.3046
+193.193.187.143,KP,AS5801,"Barker, Anderson and Daniel",,False,False,False,63.7692,30.2394
+218.46.213.58,VA,AS36234,Bowman Inc,,False,False,False,43.1937,-104.4927
+183.157.169.163,LY,AS14969,Jackson-Mcclure,,False,False,False,-66.1828,179.7167
+203.213.243.173,PE,AS34153,Baker and Sons,,False,False,False,-71.8015,8.1631
+160.5.63.100,BE,AS18380,Kim-Barnes,,False,False,False,-45.3489,42.2748
+171.103.169.36,ST,AS9680,Garcia-Mendoza,,False,False,False,65.1706,169.4866
+222.112.242.81,BN,AS62162,Phillips LLC,,False,False,False,-19.9041,-123.7762
+99.0.240.16,DK,AS23872,"Jones, Mcmahon and Spence",,False,False,False,0.7179,138.9177
+196.31.188.174,NR,AS58728,"Martin, Preston and Moore",,False,False,False,-62.8188,-2.2449
+15.70.52.133,MC,AS5508,"Bowen, Blair and Baker",,False,False,False,-14.4292,-20.3342
+89.37.79.87,TO,AS58623,"Larsen, Hernandez and Ward",,False,False,False,24.7846,-132.9549
+167.175.108.212,FR,AS17009,Johnson and Sons,,False,False,False,81.313,-23.3349
+120.236.143.241,KP,AS25217,Ruiz-Jacobson,,False,False,False,-18.8634,-131.0713
+205.122.163.1,MN,AS19676,Wood-Griffin,,False,False,False,-19.322,56.0838
+145.48.30.166,TM,AS11338,Hernandez Ltd,,False,False,False,89.1722,-128.0832
+58.126.193.216,TW,AS29716,"Perez, Brown and Hughes",,False,False,False,50.2796,44.7514

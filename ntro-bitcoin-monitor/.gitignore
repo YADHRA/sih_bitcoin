@@ -1,0 +1,21 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# GeoLite2 DBs (license-restricted, download yourself)
+enrichment/geolite2/*.mmdb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
