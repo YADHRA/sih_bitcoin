@@ -1,6 +1,66 @@
 """
-Pydantic response models: AlertOut, EntityDetailOut, GraphNodeOut,
-GraphEdgeOut, SubgraphOut.
+Pydantic response models matching Contract D exactly (field names/types are
+locked - the frontend is coded against this shape) plus the entity_id path
+validator shared by all three routers.
 
-TODO: implement
+entity_id format: graph/entity_resolution.py mints cluster ids as
+f"E{i:03d}" (e.g. "E001"). The pattern below is intentionally \\d+ (not a
+fixed 3 digits) so it doesn't break if the cluster count ever crosses 999.
+A request whose entity_id doesn't match this pattern never reaches a
+handler - FastAPI/Pydantic reject it with 422 before any lookup into the
+in-memory graph/score index happens.
 """
+
+from __future__ import annotations
+
+from typing import Annotated
+
+from fastapi import Path
+from pydantic import BaseModel, Field
+
+EntityIdPath = Annotated[
+    str,
+    Path(pattern=r"^E\d+$", description="Entity id, e.g. E001", examples=["E001"]),
+]
+
+
+class ShapFeatureOut(BaseModel):
+    feature: str
+    impact: float
+
+
+class AlertOut(BaseModel):
+    entity_id: str
+    risk_score: float
+    wallet_count: int
+    top_reason: str
+
+
+class EntityDetailOut(BaseModel):
+    entity_id: str
+    risk_score: float
+    wallets: list[str]
+    explanation: str
+    shap_top_features: list[ShapFeatureOut]
+
+
+class GraphNodeOut(BaseModel):
+    id: str
+    risk: str = Field(pattern=r"^(high|normal)$")
+    label: str
+
+
+class GraphEdgeOut(BaseModel):
+    source: str
+    target: str
+    amount: float
+    timestamp: str
+
+
+class SubgraphOut(BaseModel):
+    nodes: list[GraphNodeOut]
+    edges: list[GraphEdgeOut]
+
+
+class IntegrityOut(BaseModel):
+    hashes: dict[str, str]

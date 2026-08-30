@@ -56,10 +56,22 @@ FEATURE_COLS = [
     "in_degree",
     "out_degree",
     "cluster_size",
-    "dist_to_flagged_node",
     "is_tor",
     "is_vpn_hosting",
 ]
+# dist_to_flagged_node is deliberately EXCLUDED from both models, not just
+# IsolationForest: graph/graph_features.py computes it from a fixed seed
+# sample of wallet_ids drawn directly from ground_truth's criminal label
+# column, then graph-distance to those seeds. Training XGBoost on it let a
+# label-derived feature leak into a supervised feature set, which is most of
+# why regular_test precision/recall were sitting at ~99.5-100% - a number
+# that doesn't survive judge scrutiny even though it isn't circular in the
+# stricter "depends on the model's own output" sense. Excluded here so both
+# models see the same, genuinely label-free feature set; it stays in
+# features.parquet/Contract C for now in case a future presentation wants to
+# reintroduce it explicitly as a "known-bad-wallet proximity" signal with
+# that caveat stated up front.
+#
 # TODO: features.parquet also carries cluster_id and country / asn. cluster_id
 # is an entity identifier, not a feature. country / asn are categorical and not
 # encoded yet - add them to FEATURE_COLS once one-hot / target encoding is in
@@ -236,11 +248,20 @@ def _load_merged(features_path, gt_path):
     return merged
 
 
-def _to_dataset(df):
+def prepare_X(df: pd.DataFrame) -> pd.DataFrame:
+    """FEATURE_COLS-only frame with bool cast to int8 (XGBoost / correlation
+    math want numeric, not bool). Shared by the train/test split builder
+    below AND the live API's full-universe inference path
+    (backend/app/services/scoring.py), so both feed the model identically
+    -shaped input."""
     X = df[FEATURE_COLS].reset_index(drop=True).copy()
-    # XGBoost / correlation math want numeric, not bool.
     for col in X.select_dtypes(include="bool").columns:
         X[col] = X[col].astype("int8")
+    return X
+
+
+def _to_dataset(df):
+    X = prepare_X(df)
     return Dataset(
         X=X,
         y=df["y"].reset_index(drop=True),

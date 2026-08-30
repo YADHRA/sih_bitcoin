@@ -3,6 +3,10 @@ venv/
 __pycache__/
 *.pyc
 .env
+.pytest_cache/
+
+# Audit logs (forensic chain-of-custody output, not source)
+logs/
 
 # Node
 node_modules/

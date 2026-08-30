@@ -11,4 +11,6 @@ shap
 networkx
 pyarrow
 pydantic
+joblib
+python-dotenv
 

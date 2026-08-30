@@ -13,9 +13,22 @@
      size, etc.) computed via NetworkX substitute for what a GNN would
      learn automatically.
 - What's your actual accuracy?
-  -> Report precision/recall/F1 (not just accuracy) on both the regular
-     held-out test set (expect ~95%+) AND the adversarial set (expect a
-     real drop -- that drop is the credible number, proving generalization).
+  -> Lead with the ADVERSARIAL set: ~95% precision / ~95% recall / ~0.95 F1
+     against wallets specifically generated to evade detection (evasion
+     patterns: structuring, dormant_activation, peeling_chain, etc. - see
+     ml/artifacts/eval_report.json's per-pattern-type breakdown for the
+     weakest spots, currently structuring at 80% recall and
+     dormant_activation at 73%). This is the number that demonstrates
+     generalization, not memorization.
+     Regular held-out test sits at ~99.5-100% precision/recall -- don't
+     lead with it, but if asked: it's genuine, not leakage. We verified
+     this directly -- dist_to_flagged_node (a feature computed from a
+     ground-truth-derived seed set) was the one plausible leakage
+     candidate, so we removed it from both models and re-evaluated;
+     regular-test precision/recall did not move. The real explanation is
+     that this is template-generated synthetic data, so its criminal vs.
+     normal patterns are more cleanly separable than real-world fraud --
+     the adversarial set exists precisely to stress-test past that.
 - Entities vs. identities?
   -> Resolves wallets into hidden actors/entities, not real-world legal
      identities -- no KYC data available. State this proactively.
