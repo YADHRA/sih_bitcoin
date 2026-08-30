@@ -370,7 +370,12 @@ class DatasetBuilder:
             fee_main = round(random.uniform(0.00001, 0.0002), 8)
             txid_main = self.add_tx(chain[i], chain[i + 1], t, remaining, fee_main, criminal=True, wallet_pool=chain)
             self.log_network(txid_main, t, criminal=not evasive)
-            hop_gap = timedelta(hours=random.randint(4, 24)) if evasive else timedelta(seconds=random.randint(5, 60))
+            # Evasive delay is randomized across a wide band that straddles
+            # compute_tx_stats's 1-hour velocity_score window (some hops land
+            # inside it, most don't) -- a fixed floor above 1h would make the
+            # forwarding leg undetectable by construction rather than merely
+            # harder to catch.
+            hop_gap = timedelta(minutes=random.randint(15, 720)) if evasive else timedelta(seconds=random.randint(5, 60))
             t_peel = t + hop_gap
             fee_peel = round(random.uniform(0.00001, 0.0002), 8)
             txid_peel = self.add_tx(chain[i], peel_wallets[i], t_peel, peel_amt, fee_peel, criminal=True, wallet_pool=chain)
@@ -428,7 +433,9 @@ class DatasetBuilder:
             amt = round(amount * random.uniform(0.90, 0.99), 8)
             txid = self.add_tx(chain[i], chain[i + 1], t, amt, fee, criminal=True, wallet_pool=chain)
             self.log_network(txid, t, criminal=not evasive)
-            gap = timedelta(hours=random.randint(2, 10)) if evasive else timedelta(seconds=random.randint(30, 240))
+            # See gen_peeling_chain: straddle the 1-hour velocity_score
+            # window instead of always exceeding it.
+            gap = timedelta(minutes=random.randint(20, 360)) if evasive else timedelta(seconds=random.randint(30, 240))
             t += gap
 
     def gen_circular(self, evasive=False):
@@ -448,7 +455,9 @@ class DatasetBuilder:
             amount = round(amount - fee, 8)
             txid = self.add_tx(frm, to, t, amount, fee, criminal=True, wallet_pool=loop)
             self.log_network(txid, t, criminal=not evasive)
-            t += (timedelta(hours=random.randint(6, 24)) if evasive else timedelta(minutes=random.randint(5, 45)))
+            # See gen_peeling_chain: straddle the 1-hour velocity_score
+            # window instead of always exceeding it.
+            t += (timedelta(minutes=random.randint(20, 720)) if evasive else timedelta(minutes=random.randint(5, 45)))
 
     def gen_dormant_activation(self, evasive=False):
         cid = self.new_cluster_id("dormant")

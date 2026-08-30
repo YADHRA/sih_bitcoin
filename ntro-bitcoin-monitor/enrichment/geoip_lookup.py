@@ -1,7 +1,9 @@
 """
 GeoIP/ASN + Tor/VPN-hosting enrichment, fully offline.
 
-country/asn come from the local MaxMind GeoLite2-City.mmdb via geoip2.
+country comes from the local MaxMind GeoLite2-City.mmdb via geoip2.
+asn comes from the local MaxMind GeoLite2-ASN.mmdb, looked up alongside City
+(GeoLite2-City does not carry ASN data on its own).
 is_tor comes from a local one-IP-per-line exit-node list.
 is_vpn_hosting comes from a hardcoded list of real-world hosting/VPN ASNs.
 
@@ -18,6 +20,7 @@ _ENRICHMENT_DIR = Path(__file__).resolve().parent
 _REPO_ROOT = _ENRICHMENT_DIR.parent
 
 MMDB_PATH = _ENRICHMENT_DIR / "GeoLite2-City.mmdb"
+ASN_MMDB_PATH = _ENRICHMENT_DIR / "GeoLite2-ASN.mmdb"
 TOR_LIST_PATH = _ENRICHMENT_DIR / "tor_exit_nodes.txt"
 TOR_NODES_PARQUET = _REPO_ROOT / "data" / "processed" / "tor_nodes.parquet"
 
@@ -73,7 +76,16 @@ if not MMDB_PATH.exists():
         "and re-run."
     )
 
+if not ASN_MMDB_PATH.exists():
+    raise FileNotFoundError(
+        f"MaxMind GeoLite2-ASN.mmdb not found at {ASN_MMDB_PATH}. "
+        "is_vpn_hosting depends on ASN data, which GeoLite2-City does not "
+        "carry -- it is not downloaded or faked automatically. Place the "
+        "real .mmdb at this exact path and re-run."
+    )
+
 _reader = geoip2.database.Reader(str(MMDB_PATH))
+_asn_reader = geoip2.database.Reader(str(ASN_MMDB_PATH))
 
 _cache: dict = {}
 
@@ -95,10 +107,12 @@ def lookup_ip(ip: str) -> dict:
     try:
         city_resp = _reader.city(ip)
         result["country"] = city_resp.country.iso_code
-        # Standard GeoLite2-City does not carry ASN (that's normally a
-        # separate GeoLite2-ASN.mmdb); this field is only populated if the
-        # bundled .mmdb edition happens to include it.
-        asn_num = getattr(city_resp.traits, "autonomous_system_number", None)
+    except (geoip2.errors.AddressNotFoundError, ValueError, TypeError):
+        pass
+
+    try:
+        asn_resp = _asn_reader.asn(ip)
+        asn_num = asn_resp.autonomous_system_number
         result["asn"] = asn_num
         if asn_num is not None and asn_num in VPN_HOSTING_ASNS:
             result["is_vpn_hosting"] = True

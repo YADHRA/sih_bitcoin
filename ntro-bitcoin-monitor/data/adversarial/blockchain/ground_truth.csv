@@ -258,50 +258,45 @@ bc1qcdb08ddee4ee142443bddf1bf0ddd9f8aeeafe,criminal,circular,cluster_circular_22
 bc1q713ebaed4c1a98889dccafe414c09e115a5ffc,criminal,circular,cluster_circular_22,Wallet is part of a 4-hop circular transaction loop that returns funds to the originating wallet.,0.797
 bc1q4fd172e1b955a8bb5f9f8f77eebb300db3be0a,criminal,circular,cluster_circular_22,Wallet is part of a 4-hop circular transaction loop that returns funds to the originating wallet.,0.781
 bc1qe0751bfbade76ec6cf1bf74d58721a8cdc40fd,criminal,circular,cluster_circular_22,Wallet is part of a 4-hop circular transaction loop that returns funds to the originating wallet.,0.791
-bc1q89eab62dfec6bb1b0afb6fdb218ea518b2c2a1,criminal,circular,cluster_circular_23,Wallet is part of a 3-hop circular transaction loop that returns funds to the originating wallet.,0.767
-bc1q55a89f45baf3c1cec068d7c24afceedea1aeb2,criminal,circular,cluster_circular_23,Wallet is part of a 3-hop circular transaction loop that returns funds to the originating wallet.,0.757
-bc1qabeb09dc6e12e4c125bf6dfbecda99a4f22c2c,criminal,circular,cluster_circular_23,Wallet is part of a 3-hop circular transaction loop that returns funds to the originating wallet.,0.727
-bc1q8854cbcadeb4cf7e6a03bd5464efd1ff359aaf,criminal,dormant_activation,cluster_dormant_24,Wallet was dormant for 44 days then processed 3 transactions in a short burst.,0.619
-bc1qbb3aa011cbc9c6befb72c2aad3ccd82959d36d,criminal,dormant_activation,cluster_dormant_24,Counterparty wallet involved in a dormant-reactivation burst.,0.534
-bc1q028af1aaf88f74721844ddeae299bfbff1fa0a,criminal,dormant_activation,cluster_dormant_24,Counterparty wallet involved in a dormant-reactivation burst.,0.534
-bc1qf9c61a39cef2917252caeeae2e9eefdcdb0354,criminal,dormant_activation,cluster_dormant_24,Counterparty wallet involved in a dormant-reactivation burst.,0.527
-bc1qddfbe21fce5e0b7df8eb89bcd20aebdbf38b3d,criminal,dormant_activation,cluster_dormant_24,Counterparty wallet involved in a dormant-reactivation burst.,0.521
-bc1qc61bdb3f36d3fcee58b5d7cb8e9b67fb7a01dc,criminal,dormant_activation,cluster_dormant_24,Counterparty wallet involved in a dormant-reactivation burst.,0.586
-bc1q02aa8abdabb86bfb6eaded5b41b9da8680cdf5,criminal,dormant_activation,cluster_dormant_25,Wallet was dormant for 24 days then processed 5 transactions in a short burst.,0.547
-bc1q8ff49b9e3bee9e6ccad6c1daf3ac3df1ca1cd2,criminal,dormant_activation,cluster_dormant_25,Counterparty wallet involved in a dormant-reactivation burst.,0.543
-bc1qab96fbf2bda8ba5abdbc4f97fdc6d5f48bddbc,criminal,dormant_activation,cluster_dormant_25,Counterparty wallet involved in a dormant-reactivation burst.,0.544
-bc1qd06bc7ffcf06e832bd305a4f89b3e978622c70,criminal,dormant_activation,cluster_dormant_25,Counterparty wallet involved in a dormant-reactivation burst.,0.539
-bc1q6ac7b74bfad30d2f4dac3a2d1edfcf420dffe3,criminal,dormant_activation,cluster_dormant_25,Counterparty wallet involved in a dormant-reactivation burst.,0.56
-bc1qbcfdd4fa7cbe1de8dea50ffcd792a1c4aa5cb6,criminal,dormant_activation,cluster_dormant_26,Wallet was dormant for 45 days then processed 4 transactions in a short burst.,0.546
-bc1q7dcd1dea4e5f4babcb07d2fc68fcefb1dbfe55,criminal,dormant_activation,cluster_dormant_26,Counterparty wallet involved in a dormant-reactivation burst.,0.592
-bc1q186a7efe15663ac551f5e5c9fddb7ad6d8f9b8,criminal,dormant_activation,cluster_dormant_26,Counterparty wallet involved in a dormant-reactivation burst.,0.597
-bc1q4ab035e557b3af5ede8460e1ec56e53bfdfec2,criminal,dormant_activation,cluster_dormant_26,Counterparty wallet involved in a dormant-reactivation burst.,0.617
-bc1qade98c31670233e510bdaa5de25cb58a940bee,criminal,dormant_activation,cluster_dormant_26,Counterparty wallet involved in a dormant-reactivation burst.,0.552
-bc1q292669fcb7b1fd5e9dbd5c9d706ce23e71d2bb,criminal,dormant_activation,cluster_dormant_26,Counterparty wallet involved in a dormant-reactivation burst.,0.536
-bc1qaa6dbdc125f7e159f8cbad18bb05f3fa7f1c61,criminal,dormant_activation,cluster_dormant_26,Counterparty wallet involved in a dormant-reactivation burst.,0.533
-bc1qbcfaea71bf1a6aa7bbdfefeeebe071cfa8eda1,criminal,dormant_activation,cluster_dormant_27,Wallet was dormant for 41 days then processed 3 transactions in a short burst.,0.553
-bc1q634ac6b33df82a228bc0a04aebb531112fd3e8,criminal,dormant_activation,cluster_dormant_27,Counterparty wallet involved in a dormant-reactivation burst.,0.567
-bc1qa2bc0a5a8aabdac6e980af78bcb709fbdc7311,criminal,dormant_activation,cluster_dormant_27,Counterparty wallet involved in a dormant-reactivation burst.,0.556
-bc1q41a82acf5bdfbbedbdbc4eedf6e1d56ff4c66a,criminal,dormant_activation,cluster_dormant_27,Counterparty wallet involved in a dormant-reactivation burst.,0.531
-bc1qbe3baeff7670c23cb9b792ab48b008ceb2ee1a,criminal,dormant_activation,cluster_dormant_27,Counterparty wallet involved in a dormant-reactivation burst.,0.554
-bc1qa7614b4e5bf1da1bcda0ac142d3ddd73c6aaf2,criminal,dormant_activation,cluster_dormant_27,Counterparty wallet involved in a dormant-reactivation burst.,0.549
-bc1q46affaefcb5bb3f7d34b3e23ebfee1b4b5d5bc,criminal,structuring,cluster_structuring_28,Source wallet split 6.247 BTC into 4 sub-threshold transfers to distinct wallets.,0.649
-bc1qde09feec9aefca5c5baeeebccd76f40f46f6ae,criminal,structuring,cluster_structuring_28,Receiver wallet in a structuring/smurfing distribution.,0.641
-bc1q149825acc1730bcbeff82d1eb83de354bf77b2,criminal,structuring,cluster_structuring_28,Receiver wallet in a structuring/smurfing distribution.,0.64
-bc1qf63096eaf6d144fee5d572e058fceb100c2dc5,criminal,structuring,cluster_structuring_28,Receiver wallet in a structuring/smurfing distribution.,0.638
-bc1q05d39e246e173afc1c6bd78f6518ebbd43fbeb,criminal,structuring,cluster_structuring_28,Receiver wallet in a structuring/smurfing distribution.,0.561
-bc1q9e24d2b9338b2f8e5abebc0442abffcedb420f,criminal,structuring,cluster_structuring_29,Source wallet split 3.393 BTC into 4 sub-threshold transfers to distinct wallets.,0.639
-bc1q0e0172892c5752dffbd68152eed709c4b187be,criminal,structuring,cluster_structuring_29,Receiver wallet in a structuring/smurfing distribution.,0.578
-bc1q3b776683b201ada48eab95ac6c317f3f65abbf,criminal,structuring,cluster_structuring_29,Receiver wallet in a structuring/smurfing distribution.,0.604
-bc1q6572ad014d69e2acdecb6c8a8f5cd8afec3f69,criminal,structuring,cluster_structuring_29,Receiver wallet in a structuring/smurfing distribution.,0.603
-bc1qdbd8dbc3fc56d4beaab332f3dcfbb463aed9ff,criminal,structuring,cluster_structuring_29,Receiver wallet in a structuring/smurfing distribution.,0.63
-bc1qfebaa45f65ce5edcfe68756f30a28ab5c7dfe2,criminal,structuring,cluster_structuring_30,Source wallet split 5.334 BTC into 4 sub-threshold transfers to distinct wallets.,0.643
-bc1qf21bc4af0f39bf5c82bb1bc8da02c524ae0bef,criminal,structuring,cluster_structuring_30,Receiver wallet in a structuring/smurfing distribution.,0.555
-bc1q33ee1c4e13d3381fcc09dc825284ea47640d7e,criminal,structuring,cluster_structuring_30,Receiver wallet in a structuring/smurfing distribution.,0.581
-bc1q5dffe5e1fde7d051bbbaabc54a34cd52a4d6de,criminal,structuring,cluster_structuring_30,Receiver wallet in a structuring/smurfing distribution.,0.578
-bc1q866d4f5a7caef59e1ca4ef4fe61f33bae184ee,criminal,structuring,cluster_structuring_30,Receiver wallet in a structuring/smurfing distribution.,0.618
-bc1q0d44f38ef9c6dfe1c561925a4857ad3b06df0d,criminal,structuring,cluster_structuring_31,Source wallet split 3.314 BTC into 4 sub-threshold transfers to distinct wallets.,0.645
-bc1q78ce7ef94cc7a8fe0e4cd03bbead4e0d3bfb70,criminal,structuring,cluster_structuring_31,Receiver wallet in a structuring/smurfing distribution.,0.573
-bc1q5cedaa5d9ab1ed4cb9b4bab94af88fa44ab505,criminal,structuring,cluster_structuring_31,Receiver wallet in a structuring/smurfing distribution.,0.616
-bc1q2e2eff4bcebc0ecdae09e44a76ca5c90fbdbb3,criminal,structuring,cluster_structuring_31,Receiver wallet in a structuring/smurfing distribution.,0.631
-bc1qeefcaaabdb6b822bf3ec09d2f19fcbd32d0ca4,criminal,structuring,cluster_structuring_31,Receiver wallet in a structuring/smurfing distribution.,0.575
+bc1q8c0debfd8de9745dbcddbbcbda6abb6471e4b6,criminal,circular,cluster_circular_23,Wallet is part of a 3-hop circular transaction loop that returns funds to the originating wallet.,0.722
+bc1qce21acfabfdac7647f1efaa9d6aa27c3deaa58,criminal,circular,cluster_circular_23,Wallet is part of a 3-hop circular transaction loop that returns funds to the originating wallet.,0.704
+bc1q8bf73a6fe19e41d4a50e34d1b623f80a8edfc6,criminal,circular,cluster_circular_23,Wallet is part of a 3-hop circular transaction loop that returns funds to the originating wallet.,0.735
+bc1q3b729ca8854cbcadeb4cf7e6a03bd5464efd1f,criminal,dormant_activation,cluster_dormant_24,Wallet was dormant for 32 days then processed 3 transactions in a short burst.,0.578
+bc1qe551e3ebb3aa011cbc9c6befb72c2aad3ccd82,criminal,dormant_activation,cluster_dormant_24,Counterparty wallet involved in a dormant-reactivation burst.,0.595
+bc1q959d36d028af1aaf88f74721844ddeae299bfb,criminal,dormant_activation,cluster_dormant_24,Counterparty wallet involved in a dormant-reactivation burst.,0.554
+bc1qff1fa0af9c61a39cef2917252caeeae2e9eefd,criminal,dormant_activation,cluster_dormant_24,Counterparty wallet involved in a dormant-reactivation burst.,0.549
+bc1qcdb0354ddfbe21fce5e0b7df8eb89bcd20aebd,criminal,dormant_activation,cluster_dormant_24,Counterparty wallet involved in a dormant-reactivation burst.,0.615
+bc1qae09eb96fcdbbcac0012f9e7b6168cc9061ac3,criminal,dormant_activation,cluster_dormant_25,Wallet was dormant for 38 days then processed 3 transactions in a short burst.,0.553
+bc1q2702aa8abdabb86bfb6eaded5b41b9da8680cd,criminal,dormant_activation,cluster_dormant_25,Counterparty wallet involved in a dormant-reactivation burst.,0.522
+bc1qf5e4a9c7df7cda6d5ce94bcc2e86c99d3b702b,criminal,dormant_activation,cluster_dormant_25,Counterparty wallet involved in a dormant-reactivation burst.,0.551
+bc1q9aef9d7b38aa575fc9db37eeed8b468dfd6c97,criminal,dormant_activation,cluster_dormant_25,Counterparty wallet involved in a dormant-reactivation burst.,0.566
+bc1qfcb52ed8efbdcb0bed5093963bcd93cdbcacaa,criminal,dormant_activation,cluster_dormant_25,Counterparty wallet involved in a dormant-reactivation burst.,0.604
+bc1qbe8e4429b07bf7c3922ebd4e1fbfee63af897e,criminal,dormant_activation,cluster_dormant_26,Wallet was dormant for 37 days then processed 3 transactions in a short burst.,0.52
+bc1qe6cd9004f63594efbddda0edb273cf373accbc,criminal,dormant_activation,cluster_dormant_26,Counterparty wallet involved in a dormant-reactivation burst.,0.535
+bc1qfdd4fa7cbe1de8dea50ffcd792a1c4aa5cb6d7,criminal,dormant_activation,cluster_dormant_26,Counterparty wallet involved in a dormant-reactivation burst.,0.543
+bc1qdcd1dea4e5f4babcb07d2fc68fcefb1dbfe551,criminal,dormant_activation,cluster_dormant_26,Counterparty wallet involved in a dormant-reactivation burst.,0.615
+bc1q86a7efe15663ac551f5e5c9fddb7ad6d8f9b84,criminal,dormant_activation,cluster_dormant_26,Counterparty wallet involved in a dormant-reactivation burst.,0.543
+bc1qbedefadecc51f9e9da5b0733a426782e9e6a9b,criminal,dormant_activation,cluster_dormant_27,Wallet was dormant for 39 days then processed 4 transactions in a short burst.,0.57
+bc1q706ce23e71d2bbaa6dbdc125f7e159f8cbad18,criminal,dormant_activation,cluster_dormant_27,Counterparty wallet involved in a dormant-reactivation burst.,0.593
+bc1qbb05f3fa7f1c611acc0cd3c4d43ae21b9c5e2f,criminal,dormant_activation,cluster_dormant_27,Counterparty wallet involved in a dormant-reactivation burst.,0.617
+bc1qcad0d26c347acd2aee40bf17daaabbedfac5db,criminal,dormant_activation,cluster_dormant_27,Counterparty wallet involved in a dormant-reactivation burst.,0.57
+bc1qf6f8b3ac455d69caf1222b2d7e6a9e6ce4bd5f,criminal,structuring,cluster_structuring_28,Source wallet split 2.329 BTC into 4 sub-threshold transfers to distinct wallets.,0.603
+bc1qe15e77b5dcdcea7dda49badba97a82595bcc7b,criminal,structuring,cluster_structuring_28,Receiver wallet in a structuring/smurfing distribution.,0.587
+bc1qf4cccc42eb56dc3fdbfb4ceddc4b7a93a3bd6a,criminal,structuring,cluster_structuring_28,Receiver wallet in a structuring/smurfing distribution.,0.606
+bc1q8ac59beb5d7ec7aed7915cbe441f8a0cdbebeb,criminal,structuring,cluster_structuring_28,Receiver wallet in a structuring/smurfing distribution.,0.568
+bc1qccdba4adf409e7a727641daac00cfe65ced6be,criminal,structuring,cluster_structuring_28,Receiver wallet in a structuring/smurfing distribution.,0.643
+bc1qcf11d056048ac4ce17e4e3ed9d44f8a286d7d9,criminal,structuring,cluster_structuring_29,Source wallet split 4.546 BTC into 4 sub-threshold transfers to distinct wallets.,0.609
+bc1qa5e76de6435d13bb89942adabe9384525e216b,criminal,structuring,cluster_structuring_29,Receiver wallet in a structuring/smurfing distribution.,0.608
+bc1qaaea4e9d58c638bb3e7eff8fe7c1a8fc6e6eaa,criminal,structuring,cluster_structuring_29,Receiver wallet in a structuring/smurfing distribution.,0.561
+bc1qae5efb7dd3defcdfcfcd9cbdebfb0a2adf20bb,criminal,structuring,cluster_structuring_29,Receiver wallet in a structuring/smurfing distribution.,0.595
+bc1q1caab8fcbc074cccafaeb477b9cfedf8e2e46f,criminal,structuring,cluster_structuring_29,Receiver wallet in a structuring/smurfing distribution.,0.566
+bc1q5eceee528abe8b124c314bdf82f1ba40bfb3ab,criminal,structuring,cluster_structuring_30,Source wallet split 5.858 BTC into 4 sub-threshold transfers to distinct wallets.,0.563
+bc1qe2647e3ce4c90a0b0a0eb8edf8ba8efc26ce1c,criminal,structuring,cluster_structuring_30,Receiver wallet in a structuring/smurfing distribution.,0.612
+bc1q52e9f77c0becad1148ddea6db34afdccaaaaa9,criminal,structuring,cluster_structuring_30,Receiver wallet in a structuring/smurfing distribution.,0.597
+bc1qba7ea6e45ad6ddc74dcaa94f3bbe4f5ca95f7d,criminal,structuring,cluster_structuring_30,Receiver wallet in a structuring/smurfing distribution.,0.562
+bc1qd897bce4db13a31dd8ca07331b20e7ba4a214d,criminal,structuring,cluster_structuring_30,Receiver wallet in a structuring/smurfing distribution.,0.587
+bc1q764a424f5af002cd48cb10c7da666cd2cba35b,criminal,structuring,cluster_structuring_31,Source wallet split 5.809 BTC into 4 sub-threshold transfers to distinct wallets.,0.632
+bc1q62fbfbabb5d3960dde373edd77db261b9a84fb,criminal,structuring,cluster_structuring_31,Receiver wallet in a structuring/smurfing distribution.,0.639
+bc1qd724bfc3c380e467eb2989cccdfb10d9e6bffb,criminal,structuring,cluster_structuring_31,Receiver wallet in a structuring/smurfing distribution.,0.552
+bc1q4eec5edceafc3f25e4e142f03dec0cc991ff8e,criminal,structuring,cluster_structuring_31,Receiver wallet in a structuring/smurfing distribution.,0.568
+bc1qb4eccf4ba8fb1154e2c60b791aaca79daa6cce,criminal,structuring,cluster_structuring_31,Receiver wallet in a structuring/smurfing distribution.,0.593
