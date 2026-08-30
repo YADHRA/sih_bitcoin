@@ -1,1 +1,112 @@
-/* global styles */
+/* Ported from the Transaction Risk Monitor design canvas (<helmet> block). */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #0b0e12;
+  color: #e6eaef;
+  font-family: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: #7fb2ff;
+  text-decoration: none;
+}
+a:hover {
+  color: #a8caff;
+}
+
+input,
+button {
+  font-family: inherit;
+}
+input:focus {
+  outline: none;
+}
+
+::selection {
+  background: #2b3a4d;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -600px 0;
+  }
+  100% {
+    background-position: 600px 0;
+  }
+}
+@keyframes fadeup {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.82);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes critpulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(240, 68, 56, 0.55);
+  }
+  50% {
+    box-shadow: 0 0 0 9px rgba(240, 68, 56, 0);
+  }
+}
+@keyframes drawer {
+  from {
+    transform: translateX(24px);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+@keyframes growx {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #262e39;
+  border-radius: 6px;
+  border: 3px solid #0b0e12;
+}

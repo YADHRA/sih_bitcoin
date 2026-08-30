@@ -35,6 +35,7 @@ class EntityScore:
     risk_score: float
     representative_wallet: str
     shap_top_features: list[dict]
+    feature_contributions: list[dict]  # every FEATURE_COL: {feature, impact, value, median}
     explanation: str
     top_reason: str
 
@@ -72,6 +73,9 @@ class ScoringService:
         # X is FEATURE_COLS-only, row-aligned with features_df (both untouched
         # order) - keep it for per-wallet SHAP/sentence generation.
         self._X = X
+        # Population median per feature - the "vs" reference the detail view
+        # shows next to each wallet's own feature value.
+        self._feature_medians = {c: float(X[c].median()) for c in ml_features.FEATURE_COLS}
 
     def _build_entity_index(self):
         self._entity_wallets: dict[str, list[str]] = (
@@ -99,13 +103,27 @@ class ScoringService:
             return None
         return float(self.wallet_scores.iloc[idx]["fused_score"])
 
-    def _shap_and_explanation(self, wallet_id: str) -> tuple[list[dict], str, str]:
+    def _shap_and_explanation(self, wallet_id: str) -> tuple[list[dict], list[dict], str, str]:
         idx = self._wallet_row_idx[wallet_id]
         row = self._X.iloc[[idx]]
-        top = shap_explain.top_shap_features(self.explainer, row, top_n=3)
-        explanation = sentence_templates.generate_explanation(top, row.iloc[0])
+        # One SHAP pass: full ranking, then slice the top 3 for the sentence.
+        full = shap_explain.top_shap_features(
+            self.explainer, row, top_n=len(ml_features.FEATURE_COLS)
+        )
+        top = full[:3]
+        vals = row.iloc[0]
+        contributions = [
+            {
+                "feature": f["feature"],
+                "impact": float(f["impact"]),
+                "value": float(vals[f["feature"]]),
+                "median": self._feature_medians[f["feature"]],
+            }
+            for f in full
+        ]
+        explanation = sentence_templates.generate_explanation(top, vals)
         reason = sentence_templates.top_reason(top)
-        return top, explanation, reason
+        return top, contributions, explanation, reason
 
     def _compute_entity_score(self, entity_id: str) -> EntityScore:
         wallets = self._entity_wallets[entity_id]
@@ -115,7 +133,7 @@ class ScoringService:
         representative_wallet = best_row["wallet_id"]
         risk_score = float(best_row["fused_score"])
 
-        shap_top, explanation, reason = self._shap_and_explanation(representative_wallet)
+        shap_top, contributions, explanation, reason = self._shap_and_explanation(representative_wallet)
 
         return EntityScore(
             entity_id=entity_id,
@@ -123,6 +141,7 @@ class ScoringService:
             risk_score=risk_score,
             representative_wallet=representative_wallet,
             shap_top_features=shap_top,
+            feature_contributions=contributions,
             explanation=explanation,
             top_reason=reason,
         )

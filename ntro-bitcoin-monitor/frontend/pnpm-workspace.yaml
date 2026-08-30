@@ -1,0 +1,4 @@
+# esbuild ships its platform binary via the @esbuild/<platform> optional
+# dependency; its postinstall is only a sanity check, so allow it to run.
+allowBuilds:
+  esbuild: true

@@ -39,7 +39,7 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 LOG_DIR = REPO_ROOT / "logs"
 AUDIT_LOG_PATH = LOG_DIR / "audit.log"
 
-AUDITED_PREFIXES = ("/alerts", "/entity", "/graph")
+AUDITED_PREFIXES = ("/alerts", "/entity", "/evaluation", "/graph", "/map")
 
 audit_logger = logging.getLogger("ntro.audit")
 audit_logger.setLevel(logging.INFO)

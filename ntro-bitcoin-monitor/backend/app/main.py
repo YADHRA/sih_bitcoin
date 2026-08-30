@@ -19,7 +19,7 @@ from contextlib import asynccontextmanager
 
 from fastapi import Depends, FastAPI
 
-from backend.app.routers import alerts, entity, graph
+from backend.app.routers import alerts, entity, entity_map, evaluation, graph
 from backend.app.schemas.models import IntegrityOut
 from backend.app.security import AuditLogMiddleware, verify_api_key
 from backend.app.services.data_loader import load_app_data
@@ -43,6 +43,8 @@ app.add_middleware(AuditLogMiddleware)
 
 app.include_router(alerts.router)
 app.include_router(entity.router)
+app.include_router(entity_map.router)
+app.include_router(evaluation.router)
 app.include_router(graph.router)
 
 

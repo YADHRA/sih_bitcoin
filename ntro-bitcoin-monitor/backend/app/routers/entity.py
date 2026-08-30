@@ -10,7 +10,12 @@ from __future__ import annotations
 
 from fastapi import APIRouter, Depends, HTTPException, status
 
-from backend.app.schemas.models import EntityDetailOut, EntityIdPath, ShapFeatureOut
+from backend.app.schemas.models import (
+    EntityDetailOut,
+    EntityIdPath,
+    FeatureContributionOut,
+    ShapFeatureOut,
+)
 from backend.app.security import verify_api_key
 from backend.app.services.data_loader import AppData, get_app_data
 
@@ -33,7 +38,9 @@ def get_entity(
     return EntityDetailOut(
         entity_id=score.entity_id,
         risk_score=round(score.risk_score, 4),
+        representative_wallet=score.representative_wallet,
         wallets=score.wallets,
         explanation=score.explanation,
         shap_top_features=[ShapFeatureOut(**f) for f in score.shap_top_features],
+        feature_contributions=[FeatureContributionOut(**f) for f in score.feature_contributions],
     )
