@@ -1,4 +1,5 @@
 pandas
+numpy
 lxml
 faker
 geoip2
@@ -10,3 +11,4 @@ shap
 networkx
 pyarrow
 pydantic
+
