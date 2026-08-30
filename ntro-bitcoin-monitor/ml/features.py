@@ -11,25 +11,30 @@ adversarial set lives in its own folder (data/processed/adversarial/), shares
 zero wallet_ids with the main set, is never split and never used for training
 - it is only ever scored and evaluated.
 
+This module also hosts compute_tx_stats() (per-wallet transaction statistics),
+which graph/build_features.py imports while assembling features.parquet.
+
 Inputs : data/processed/features.parquet
          data/processed/ground_truth_DO_NOT_USE_AS_FEATURE.parquet
          data/processed/adversarial/features.parquet
          data/processed/adversarial/ground_truth_DO_NOT_USE_AS_FEATURE.parquet
-Run    : imported as a module (no __main__ entrypoint).
+Run    : imported as a module. `python ml/features.py` runs a standalone
+         self-check of compute_tx_stats against the real transactions.
 """
 
 import collections
 import os
 
+import numpy as np
 import pandas as pd
 from sklearn.model_selection import train_test_split
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(BASE)
 
-# Person 4 -> Person 5 handoff. Swap in the real graph feature table the moment
-# graph/graph_features.py delivers - nothing here changes if the column names
-# below stay the same.
+# Person 4 -> Person 5 handoff, produced by graph/build_features.py. Swap in a
+# refreshed table any time - nothing here changes if the column names below
+# stay the same.
 FEATURES_PATH = os.path.join(REPO, "data", "processed", "features.parquet")
 GROUND_TRUTH_PATH = os.path.join(
     REPO, "data", "processed", "ground_truth_DO_NOT_USE_AS_FEATURE.parquet"
@@ -41,8 +46,8 @@ ADV_GROUND_TRUTH_PATH = os.path.join(
     REPO, "data", "processed", "adversarial", "ground_truth_DO_NOT_USE_AS_FEATURE.parquet"
 )
 
-# The agreed feature contract. One-line change here when Person 4 adds real
-# GeoIP/Tor-derived columns - do NOT hardcode this list anywhere else.
+# The agreed feature contract. Update here (one line) when the feature set
+# changes - do NOT hardcode this list anywhere else.
 FEATURE_COLS = [
     "avg_amount",
     "amount_variance",
@@ -52,7 +57,13 @@ FEATURE_COLS = [
     "out_degree",
     "cluster_size",
     "dist_to_flagged_node",
+    "is_tor",
+    "is_vpn_hosting",
 ]
+# TODO: features.parquet also carries cluster_id and country / asn. cluster_id
+# is an entity identifier, not a feature. country / asn are categorical and not
+# encoded yet - add them to FEATURE_COLS once one-hot / target encoding is in
+# place.
 
 # Never use label / pattern_type / cluster_id / reason / confidence as features.
 # label is the training target; pattern_type is for reporting breakdowns only.
@@ -66,6 +77,80 @@ TEST_SIZE = 0.25
 Dataset = collections.namedtuple("Dataset", "X y wallet_ids pattern_type")
 
 
+def compute_tx_stats(df: pd.DataFrame) -> pd.DataFrame:
+    """Per-wallet transaction-stat features: avg_amount, amount_variance,
+    avg_time_delta, velocity_score. Aggregated across ALL of a wallet's
+    appearances (sender + receiver, explicitly both).
+
+    velocity_score -- pinned definition (this was left open in the spec, so
+    this exact definition was flagged back and confirmed): for each of a
+    wallet's receive events at time t, sum its outgoing amounts within 1 hour
+    after t, divide by the amount received in that event, average across all
+    receive events, cap at 1.0 (a wallet forwarding more than it received in
+    the window is capped rather than left unbounded -- it's still "fully
+    passed through", not "extra suspicious" by this metric). Wallets that
+    never receive get 0.
+    """
+    out_df = df[["from_wallet", "amount", "timestamp"]].rename(
+        columns={"from_wallet": "wallet_id"}
+    )
+    in_df = df[["to_wallet", "amount", "timestamp"]].rename(
+        columns={"to_wallet": "wallet_id"}
+    )
+    combined = pd.concat([out_df, in_df], ignore_index=True)
+
+    universe = pd.Index(sorted(set(df["from_wallet"]) | set(df["to_wallet"])), name="wallet_id")
+
+    avg_amount = combined.groupby("wallet_id")["amount"].mean().reindex(universe)
+    amount_variance = combined.groupby("wallet_id")["amount"].var().reindex(universe).fillna(0)
+
+    def _mean_consecutive_gap_seconds(ts):
+        ts_sorted = np.sort(ts.values)
+        if len(ts_sorted) < 2:
+            return 0.0
+        diffs = np.diff(ts_sorted) / np.timedelta64(1, "s")
+        return float(diffs.mean())
+
+    avg_time_delta = (
+        combined.groupby("wallet_id")["timestamp"]
+        .apply(_mean_consecutive_gap_seconds)
+        .reindex(universe)
+        .fillna(0.0)
+    )
+
+    out_groups = {}
+    for wid, g in out_df.groupby("wallet_id"):
+        ts = g["timestamp"].values
+        amt = g["amount"].values
+        order = np.argsort(ts)
+        out_groups[wid] = (ts[order], amt[order])
+
+    velocity = {}
+    for wid, g in in_df.groupby("wallet_id"):
+        ts_out, amt_out = out_groups.get(
+            wid, (np.array([], dtype="datetime64[ns]"), np.array([]))
+        )
+        ratios = []
+        for t, r_amt in zip(g["timestamp"].values, g["amount"].values):
+            window_end = t + np.timedelta64(1, "h")
+            mask = (ts_out > t) & (ts_out <= window_end)
+            outgoing_sum = amt_out[mask].sum()
+            ratio = outgoing_sum / r_amt if r_amt != 0 else 0.0
+            ratios.append(min(ratio, 1.0))
+        velocity[wid] = float(np.mean(ratios)) if ratios else 0.0
+
+    velocity_score = pd.Series(velocity, name="velocity_score").reindex(universe).fillna(0.0)
+
+    return pd.DataFrame(
+        {
+            "avg_amount": avg_amount,
+            "amount_variance": amount_variance,
+            "avg_time_delta": avg_time_delta,
+            "velocity_score": velocity_score,
+        }
+    )
+
+
 def _load_merged(features_path, gt_path):
     """Load + inner-merge one (features, ground_truth) pair on wallet_id.
 
@@ -76,9 +161,8 @@ def _load_merged(features_path, gt_path):
         if not os.path.exists(path):
             raise FileNotFoundError(
                 f"{kind} parquet not found: {path}\n"
-                "  provide Person 4's data/processed/features.parquet (or the "
-                "agreed mock stand-in with the same columns) before running the "
-                "ML stage."
+                "  build it with graph/build_features.py (pass the matching data "
+                "root for the adversarial set) before running the ML stage."
             )
 
     feats = pd.read_parquet(features_path)
@@ -153,8 +237,12 @@ def _load_merged(features_path, gt_path):
 
 
 def _to_dataset(df):
+    X = df[FEATURE_COLS].reset_index(drop=True).copy()
+    # XGBoost / correlation math want numeric, not bool.
+    for col in X.select_dtypes(include="bool").columns:
+        X[col] = X[col].astype("int8")
     return Dataset(
-        X=df[FEATURE_COLS].reset_index(drop=True),
+        X=X,
         y=df["y"].reset_index(drop=True),
         wallet_ids=df["wallet_id"].reset_index(drop=True),
         pattern_type=df["pattern_type"].reset_index(drop=True),
@@ -192,3 +280,23 @@ def load_adversarial():
         f"(criminal frac={df['y'].mean():.3f})"
     )
     return _to_dataset(df)
+
+
+if __name__ == "__main__":
+    from pathlib import Path
+    import sys
+
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+    from graph.build_features import ingest_transactions
+
+    repo_root = Path(__file__).resolve().parent.parent
+    df = ingest_transactions(repo_root)
+    feat = compute_tx_stats(df)
+    print(feat.describe())
+    print(feat.isna().sum())
+
+    gt = pd.read_parquet(repo_root / "data" / "processed" / "ground_truth_DO_NOT_USE_AS_FEATURE.parquet")
+    passthrough = gt[gt["pattern_type"] == "rapid_passthrough"]["wallet_id"].head(5)
+    for w in passthrough:
+        if w in feat.index:
+            print(f"rapid_passthrough wallet {w}: velocity_score={feat.loc[w, 'velocity_score']:.3f}")

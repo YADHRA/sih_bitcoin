@@ -10,7 +10,7 @@ Inputs : ml/features.py (X_train / y_train from the non-adversarial split)
 Outputs: ml/artifacts/xgb_model.json
          ml/artifacts/xgb_predictions.csv  (wallet_id, xgb_score, dataset)
                                            dataset in {regular_test, adversarial_test}
-Run    : python ml/xgboost_model.py
+Run    : python -m ml.xgboost_model   (from the repo root)
 """
 
 import os
@@ -18,7 +18,7 @@ import os
 import pandas as pd
 from xgboost import XGBClassifier
 
-import features
+from ml import features
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 ARTIFACTS = os.path.join(BASE, "artifacts")
@@ -109,7 +109,7 @@ def main():
     for tag, grp in preds.groupby("dataset"):
         print(f"  {tag:16s}: {len(grp):5d} rows, mean xgb_score={grp['xgb_score'].mean():.4f}")
 
-    print("\nDONE. next: python ml/fuse_scores.py")
+    print("\nDONE. next: python -m ml.fuse_scores")
 
 
 if __name__ == "__main__":

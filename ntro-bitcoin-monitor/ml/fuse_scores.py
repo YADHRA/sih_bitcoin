@@ -14,7 +14,7 @@ Inputs : ml/artifacts/xgb_predictions.csv
 Output : ml/artifacts/final_ranked_scores.csv
          (wallet_id, dataset, final_score, xgb_score, isolation_score_norm,
           final_score_0_100)  sorted by final_score desc
-Run    : python ml/fuse_scores.py
+Run    : python -m ml.fuse_scores   (from the repo root)
 """
 
 import os
@@ -37,7 +37,7 @@ def _load_isolation_scores():
         print("  WARNING: ml/artifacts/isolation_scores.csv not found - "
               "generating a seeded MOCK; replace with real ml/isolation_forest.py "
               "output before quoting final numbers")
-        import _mock_isolation_scores
+        from ml import _mock_isolation_scores
 
         _mock_isolation_scores.generate(PRED_PATH, ISO_PATH)
     iso = pd.read_csv(ISO_PATH)
@@ -106,7 +106,7 @@ def main():
     with pd.option_context("display.max_columns", None, "display.width", 120):
         print(out.head(10).to_string(index=False))
 
-    print("\nDONE. next: python ml/evaluate.py")
+    print("\nDONE. next: python -m ml.evaluate")
 
 
 if __name__ == "__main__":

@@ -12,7 +12,7 @@ Inputs : ml/artifacts/xgb_predictions.csv
          ground-truth labels + pattern_type via ml/features.py
 Outputs: ml/artifacts/eval_report.json  (full structured results)
          + a side-by-side console table
-Run    : python ml/evaluate.py
+Run    : python -m ml.evaluate   (from the repo root)
 """
 
 import datetime
@@ -27,7 +27,7 @@ from sklearn.metrics import (
     roc_auc_score,
 )
 
-import features
+from ml import features
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(BASE)

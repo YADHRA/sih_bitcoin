@@ -1,0 +1,121 @@
+ip_address,country,asn,isp,hosting_provider,is_vpn,is_tor_exit,is_cloud_provider,latitude,longitude
+109.70.100.14,AT,,,,False,True,False,48.2049,16.3662
+45.137.201.5,IT,,,,False,True,False,45.4722,9.1922
+45.84.107.200,SE,,,,False,True,False,59.3247,18.056
+185.246.191.53,FI,,,,False,True,False,60.1719,24.9347
+171.25.193.36,SE,,,,False,True,False,59.3247,18.056
+108.59.12.41,US,,,,False,True,False,39.7503,-75.5453
+64.190.76.13,IT,,,,False,True,False,45.0729,7.689
+193.189.100.197,SE,,,,False,True,False,59.3247,18.056
+195.80.151.242,BG,,,,False,True,False,42.6951,23.325
+34.128.49.136,CA,15169.0,Google Cloud,GCP,False,False,True,45.5075,-73.5887
+16.146.51.17,US,16509.0,Amazon Web Services,AWS,False,False,True,45.8401,-119.705
+52.219.169.211,DE,16509.0,Amazon Web Services,AWS,True,False,False,50.1169,8.6837
+3.5.137.217,DE,16509.0,Amazon Web Services,AWS,False,False,True,50.1169,8.6837
+136.92.249.51,SG,15169.0,Google Cloud,GCP,False,False,True,1.2872,103.8507
+16.214.33.68,JP,16509.0,Amazon Web Services,AWS,False,False,True,35.6893,139.6899
+162.222.176.16,US,15169.0,Google Cloud,GCP,False,False,True,41.2591,-95.8517
+162.216.148.83,US,15169.0,Google Cloud,GCP,False,False,True,32.8608,-79.9746
+150.222.38.196,US,16509.0,Amazon Web Services,AWS,True,False,False,37.751,-97.822
+104.255.56.56,US,16509.0,Amazon Web Services,AWS,False,False,True,39.0469,-77.4903
+35.220.15.27,US,15169.0,Google Cloud,GCP,False,False,True,32.8608,-79.9746
+15.230.16.29,US,16509.0,Amazon Web Services,AWS,True,False,False,37.751,-97.822
+34.145.138.100,US,15169.0,Google Cloud,GCP,False,False,True,38.894,-77.0365
+16.64.39.168,US,16509.0,Amazon Web Services,AWS,False,False,True,39.9587,-82.9987
+23.236.50.45,US,15169.0,Google Cloud,GCP,False,False,True,41.2591,-95.8517
+99.151.125.32,US,16509.0,Amazon Web Services,AWS,True,False,False,37.3388,-121.8916
+34.184.83.104,TW,15169.0,Google Cloud,GCP,False,False,True,25.053,121.5259
+3.248.244.61,IE,16509.0,Amazon Web Services,AWS,False,False,True,53.3354,-6.252
+150.222.234.40,US,16509.0,Amazon Web Services,AWS,False,False,True,37.751,-97.822
+150.222.152.103,US,16509.0,Amazon Web Services,AWS,True,False,False,37.751,-97.822
+15.230.186.76,US,16509.0,Amazon Web Services,AWS,True,False,False,37.751,-97.822
+51.16.238.75,IL,16509.0,Amazon Web Services,AWS,False,False,True,32.0804,34.7807
+34.40.102.36,DE,15169.0,Google Cloud,GCP,True,False,False,50.1169,8.6837
+34.118.198.221,US,15169.0,Google Cloud,GCP,False,False,True,45.5999,-121.1871
+150.222.80.129,US,16509.0,Amazon Web Services,AWS,True,False,False,37.751,-97.822
+15.220.252.222,US,16509.0,Amazon Web Services,AWS,True,False,False,36.175,-115.1372
+86.53.130.59,GB,,James-Greene,,False,False,False,51.5909,-0.0215
+210.134.166.168,JP,,Wright Inc,,False,False,False,35.69,139.69
+207.247.156.65,US,,Daniel-Schmidt,,False,False,False,37.751,-97.822
+102.63.189.252,EG,,"Ryan, Mays and Burns",,False,False,False,30.03,31.47
+98.204.246.113,US,,Bowen-Chapman,,False,False,False,39.6249,-75.8351
+106.0.45.102,CN,,Short-Hensley,,False,False,False,34.7732,113.722
+208.77.229.171,US,,Hernandez Ltd,,False,False,False,37.1148,-81.5195
+94.248.82.230,ES,,Horn LLC,,False,False,False,41.442,2.171
+136.204.85.148,US,,Arroyo PLC,,False,False,False,42.8987,-75.6402
+46.100.202.111,IR,,"Schroeder, Harrison and Powell",,False,False,False,35.698,51.4115
+9.159.169.136,GB,,Grant-Coleman,,False,False,False,51.4964,-0.1224
+95.124.163.201,ES,,Mayo-Ferguson,,False,False,False,40.3851,-3.7397
+184.190.181.227,US,,Stone-Gonzalez,,False,False,False,33.6324,-112.1262
+219.109.159.63,JP,,Davila-Howard,,False,False,False,35.69,139.69
+102.9.84.255,EG,,Farley Ltd,,False,False,False,30.0507,31.2489
+197.84.144.222,ZA,,Adkins Group,,False,False,False,-29.0,24.0
+113.168.68.29,VN,,"Buckley, Thompson and Gordon",,False,False,False,16.1667,107.8333
+58.239.7.135,KR,,Johnson Inc,,False,False,False,35.3447,129.0299
+79.185.35.207,PL,,Wells Group,,False,False,False,52.2299,21.0093
+218.132.90.52,JP,,Zuniga Ltd,,False,False,False,35.69,139.69
+167.130.112.26,AU,,Thomas PLC,,False,False,False,-33.494,143.2104
+57.222.35.201,IE,,James and Sons,,False,False,False,53.3472,-6.2439
+167.66.215.20,US,,"Sullivan, Yoder and Dickson",,False,False,False,37.751,-97.822
+184.79.189.218,US,,"Lewis, Scott and Powell",,False,False,False,37.751,-97.822
+79.135.45.200,IT,,Gomez Ltd,,False,False,False,43.1479,12.1097
+27.18.89.11,CN,,Nielsen-Anderson,,False,False,False,30.5851,114.2662
+223.205.140.28,TH,,"Greene, Burgess and Franklin",,False,False,False,17.7168,100.5445
+176.25.3.234,GB,,Martinez-Wilson,,False,False,False,51.4964,-0.1224
+184.129.115.25,US,,Thompson-Thompson,,False,False,False,37.751,-97.822
+80.93.231.179,RS,,Glass PLC,,False,False,False,44.8046,20.4637
+55.246.109.217,US,,Townsend-Yates,,False,False,False,37.751,-97.822
+195.149.16.50,GB,,Wilson-Short,,False,False,False,52.6259,1.3032
+207.44.146.248,US,,Gregory PLC,,False,False,False,37.751,-97.822
+182.39.227.87,CN,,Smith-Wall,,False,False,False,34.7732,113.722
+172.158.182.65,GB,,Robinson-Ross,,False,False,False,51.4964,-0.1224
+182.44.118.94,CN,,Cruz-Cervantes,,False,False,False,34.7732,113.722
+63.237.176.20,US,,"Davis, Hobbs and Leblanc",,False,False,False,36.129,-115.2765
+98.48.161.244,US,,"Vincent, Townsend and Hall",,False,False,False,32.7147,-79.9526
+75.223.88.154,US,,"Perez, Cortez and Rodriguez",,False,False,False,36.1682,-115.2166
+112.40.251.230,CN,,"Le, Robinson and Lamb",,False,False,False,34.7732,113.722
+192.98.182.165,FI,,"Dawson, Reyes and Kim",,False,False,False,60.1717,24.9349
+20.131.53.118,US,,Khan Group,,False,False,False,37.751,-97.822
+112.20.178.253,CN,,Jones-Carter,,False,False,False,34.7732,113.722
+107.205.207.85,US,,"Baxter, Kramer and Ferguson",,False,False,False,29.7495,-95.4703
+65.151.37.49,US,,Jordan-Carter,,False,False,False,37.751,-97.822
+17.214.84.10,US,,"Mckenzie, Moore and Gray",,False,False,False,37.8203,-121.2804
+128.206.123.88,US,,"Munoz, Archer and Estrada",,False,False,False,38.9361,-92.3056
+75.4.0.6,US,,Lee-Rogers,,False,False,False,36.1671,-86.7861
+175.79.144.91,CN,,Reed Ltd,,False,False,False,34.7732,113.722
+223.229.84.138,IN,,Benson-Oconnell,,False,False,False,21.9974,79.0011
+82.18.144.8,GB,,Vance Ltd,,False,False,False,53.4296,-2.6637
+201.199.191.118,CR,,Clarke LLC,,False,False,False,9.9655,-84.0479
+122.35.30.191,KR,,"Butler, Goodwin and Mccarthy",,False,False,False,37.5359,127.2078
+136.130.175.225,US,,Valencia-Reed,,False,False,False,37.751,-97.822
+32.149.115.26,US,,Smith-Shaw,,False,False,False,37.751,-97.822
+65.191.252.254,US,,Smith LLC,,False,False,False,35.1873,-79.473
+110.80.230.86,CN,,"Good, Mooney and Dixon",,False,False,False,34.7732,113.722
+74.119.68.25,MO,,Fitzpatrick-Baker,,False,False,False,22.1592,113.5638
+104.202.3.17,US,,"Butler, Castro and Garrett",,False,False,False,47.4739,-122.6431
+168.128.239.232,ZA,,"Rivas, Obrien and Roberts",,False,False,False,-29.0,24.0
+211.137.173.223,CN,,"Smith, Garcia and Parker",,False,False,False,34.7732,113.722
+156.106.188.14,CH,,"Johnson, Brown and Evans",,False,False,False,47.1449,8.1551
+40.207.188.200,US,,"Sims, Page and Andrews",,False,False,False,37.751,-97.822
+72.68.54.172,US,,Sherman Group,,False,False,False,39.7698,-74.8874
+97.3.111.220,US,,Mccormick-Baker,,False,False,False,37.751,-97.822
+173.161.75.232,US,,Anderson-Anderson,,False,False,False,41.9462,-88.0758
+173.168.92.91,US,,Parrish-Neal,,False,False,False,28.2683,-82.2912
+154.177.220.169,EG,,Barnes-Best,,False,False,False,30.0046,31.2044
+220.218.89.184,JP,,Ward and Sons,,False,False,False,35.4405,139.5549
+158.96.167.230,US,,Ford-Richard,,False,False,False,38.4063,-121.4287
+170.178.52.141,US,,"Reyes, Serrano and Giles",,False,False,False,37.751,-97.822
+182.254.209.133,CN,,Armstrong-Garrett,,False,False,False,31.2222,121.4581
+112.167.88.212,KR,,Ortega-Hooper,,False,False,False,37.8897,127.736
+49.200.233.62,IN,,"Allen, Stevens and Smith",,False,False,False,21.9974,79.0011
+97.60.46.57,US,,Hogan-Jones,,False,False,False,37.751,-97.822
+86.59.156.50,HU,,"Gross, Hudson and Patel",,False,False,False,47.5,19.0412
+50.153.165.193,US,,"Smith, Flores and Green",,False,False,False,41.8783,-87.6907
+88.106.254.96,US,,Chapman Inc,,False,False,False,37.751,-97.822
+1.26.139.232,CN,,Johnson-Peterson,,False,False,False,34.7732,113.722
+170.196.135.182,US,,Peters LLC,,False,False,False,37.751,-97.822
+90.244.59.152,GB,,Monroe Inc,,False,False,False,51.5128,-0.0638
+177.192.26.25,BR,,"Hampton, Hall and Lopez",,False,False,False,-22.9072,-43.1883
+75.159.107.20,CA,,Jackson-Hill,,False,False,False,53.2704,-110.0917
+217.183.121.226,IE,,Jones-Ellison,,False,False,False,51.9017,-8.9492
+49.122.153.20,CN,,"Thompson, Gomez and Choi",,False,False,False,34.7732,113.722
