@@ -12,6 +12,7 @@ Implements the design in dataset_design_spec.md:
 Run: python generate_dataset.py
 """
 
+import ipaddress
 import json
 import os
 import random
@@ -19,14 +20,67 @@ import string
 import uuid
 from datetime import datetime, timedelta
 
+import geoip2.database
+import geoip2.errors
 import pandas as pd
 from faker import Faker
 
 fake = Faker()
 
 BASE = os.path.dirname(__file__)
+ENRICHMENT_DIR = os.path.join(BASE, "..", "enrichment")
 START_DATE = datetime(2024, 1, 1)
 END_DATE = datetime(2024, 6, 30)
+
+# ---------------- real-world network reference data ----------------
+# Tor exit IPs: live snapshot of the official Tor Project bulk exit list
+# (https://check.torproject.org/torbulkexitlist). Hosting/cloud IPs: live
+# snapshot of AWS's and GCP's officially published IP-range feeds, sampled
+# down for repo size (see enrichment/hosting_ip_ranges.json "_source").
+# Every IP below is resolved through the real local MaxMind GeoLite2-City
+# .mmdb (same file the enrichment pipeline uses) instead of Faker, so
+# country/lat/long in ip_metadata.csv reflect what that real database
+# actually says for that real IP.
+with open(os.path.join(ENRICHMENT_DIR, "tor_exit_nodes.txt")) as _f:
+    REAL_TOR_IPS = [line.strip() for line in _f if line.strip()]
+
+with open(os.path.join(ENRICHMENT_DIR, "hosting_ip_ranges.json")) as _f:
+    _hosting_raw = json.load(_f)
+HOSTING_RANGES = {k: v for k, v in _hosting_raw.items() if k != "_source"}
+
+_geo_reader = geoip2.database.Reader(os.path.join(ENRICHMENT_DIR, "GeoLite2-City.mmdb"))
+
+
+def geo_lookup(ip):
+    """Real GeoLite2-City lookup. Returns (country, lat, lon) or None if the
+    real database has no entry for this real IP (kept honest — GeoLite2-City
+    does not carry ASN, so callers set asn from the known real provider ASN
+    for hosting IPs, and leave it null for Tor/normal IPs like a real
+    City-only lookup would)."""
+    try:
+        resp = _geo_reader.city(ip)
+        if resp.country.iso_code is None:
+            return None
+        lat = resp.location.latitude if resp.location.latitude is not None else 0.0
+        lon = resp.location.longitude if resp.location.longitude is not None else 0.0
+        return resp.country.iso_code, round(lat, 4), round(lon, 4)
+    except (geoip2.errors.AddressNotFoundError, ValueError):
+        return None
+
+
+def random_ip_in_prefix(prefix):
+    net = ipaddress.ip_network(prefix, strict=False)
+    if net.num_addresses <= 2:
+        return str(net.network_address)
+    offset = random.randint(1, net.num_addresses - 2)
+    return str(net.network_address + offset)
+
+
+def random_public_ipv4():
+    ip = ipaddress.IPv4Address(random.randint(1, 2**32 - 2))
+    if ip.is_global and not ip.is_multicast and not ip.is_reserved and not ip.is_link_local:
+        return str(ip)
+    return None
 
 SCRIPT_TYPES_NORMAL = ["P2WPKH", "P2PKH", "P2SH", "P2TR"]
 SCRIPT_TYPES_NORMAL_W = [0.55, 0.25, 0.15, 0.05]
@@ -39,7 +93,6 @@ WALLET_TYPES_NORMAL_W = [0.70, 0.12, 0.08, 0.04, 0.06]
 BITCOIN_PORTS = [8333, 8332, 18333]
 NODE_VERSIONS = ["/Satoshi:25.0.0/", "/Satoshi:24.0.1/", "/Satoshi:26.0.0/",
                   "/Satoshi:25.1.0/", "/btcd:0.23.3/"]
-CLOUD_PROVIDERS = ["AWS", "Azure", "GCP", "DigitalOcean", "OVH", "Hetzner"]
 
 # Base confidence per typology: reflects how distinguishable each pattern
 # genuinely is from legitimate look-alike behavior in real investigations.
@@ -130,28 +183,62 @@ class DatasetBuilder:
         self._build_ip_pool(n_ips)
         self._build_normal_wallets(n_normal_wallets)
 
-    # ---- IP pool ----
+    # ---- IP pool (real Tor exits, real AWS/GCP ranges, real GeoLite2 lookups) ----
     def _build_ip_pool(self, n_ips, tor_frac=0.08, vpn_hosting_frac=0.12, cloud_frac=0.10):
         rows = []
         n_tor = int(n_ips * tor_frac)
-        n_vpn = int(n_ips * vpn_hosting_frac)
-        n_cloud = int(n_ips * cloud_frac)
-        for i in range(n_ips):
-            is_tor = i < n_tor
-            is_vpn = (not is_tor) and (i < n_tor + n_vpn)
-            is_cloud = (not is_tor) and (not is_vpn) and (i < n_tor + n_vpn + n_cloud)
+        n_hosting = int(n_ips * (vpn_hosting_frac + cloud_frac))
+        n_normal = n_ips - n_tor - n_hosting
+
+        # Real Tor exit IPs, real country/lat/long from the local GeoLite2 db.
+        # asn stays null: GeoLite2-City genuinely doesn't carry ASN data.
+        for ip in random.sample(REAL_TOR_IPS, min(n_tor, len(REAL_TOR_IPS))):
+            geo = geo_lookup(ip)
+            country, lat, lon = geo if geo else (None, 0.0, 0.0)
             rows.append({
-                "ip_address": fake.ipv4_public(),
-                "country": fake.country_code(),
-                "asn": f"AS{random.randint(1000, 65000)}",
-                "isp": fake.company(),
-                "hosting_provider": random.choice(CLOUD_PROVIDERS) if (is_cloud or is_vpn) else "",
-                "is_vpn": is_vpn,
-                "is_tor_exit": is_tor,
-                "is_cloud_provider": is_cloud,
-                "latitude": round(float(fake.latitude()), 4),
-                "longitude": round(float(fake.longitude()), 4),
+                "ip_address": ip, "country": country, "asn": None,
+                "isp": "", "hosting_provider": "",
+                "is_vpn": False, "is_tor_exit": True, "is_cloud_provider": False,
+                "latitude": lat, "longitude": lon,
             })
+
+        # Real AWS/GCP IP ranges. asn/isp are the real, known provider values;
+        # a random share is flagged as VPN rather than plain cloud since
+        # commercial VPN exit infra commonly rides on the same cloud ranges.
+        providers = list(HOSTING_RANGES.keys())
+        for _ in range(n_hosting):
+            provider = random.choice(providers)
+            info = HOSTING_RANGES[provider]
+            ip = random_ip_in_prefix(random.choice(info["prefixes"]))
+            geo = geo_lookup(ip)
+            country, lat, lon = geo if geo else (None, 0.0, 0.0)
+            is_vpn = random.random() < 0.4
+            rows.append({
+                "ip_address": ip, "country": country, "asn": info["asn"],
+                "isp": info["isp"], "hosting_provider": provider,
+                "is_vpn": is_vpn, "is_tor_exit": False, "is_cloud_provider": not is_vpn,
+                "latitude": lat, "longitude": lon,
+            })
+
+        # Real random public IPv4s, kept only if the real GeoLite2 db can
+        # actually resolve them (so country/lat/long are never fabricated).
+        attempts, max_attempts = 0, n_normal * 50
+        while len([r for r in rows if not r["is_tor_exit"] and not r["hosting_provider"]]) < n_normal and attempts < max_attempts:
+            attempts += 1
+            ip = random_public_ipv4()
+            if ip is None:
+                continue
+            geo = geo_lookup(ip)
+            if geo is None:
+                continue
+            country, lat, lon = geo
+            rows.append({
+                "ip_address": ip, "country": country, "asn": None,
+                "isp": fake.company(), "hosting_provider": "",
+                "is_vpn": False, "is_tor_exit": False, "is_cloud_provider": False,
+                "latitude": lat, "longitude": lon,
+            })
+
         self.ip_df = pd.DataFrame(rows).drop_duplicates(subset="ip_address").reset_index(drop=True)
         self.normal_ip_pool = self.ip_df[~self.ip_df.is_tor_exit & ~self.ip_df.is_vpn]["ip_address"].tolist()
         self.suspicious_ip_pool = self.ip_df[self.ip_df.is_tor_exit | self.ip_df.is_vpn]["ip_address"].tolist()

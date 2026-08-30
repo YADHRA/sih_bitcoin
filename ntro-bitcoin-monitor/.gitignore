@@ -11,6 +11,7 @@ frontend/.vite/
 
 # GeoLite2 DBs (license-restricted, download yourself)
 enrichment/geolite2/*.mmdb
+enrichment/*.mmdb
 
 # OS
 .DS_Store
